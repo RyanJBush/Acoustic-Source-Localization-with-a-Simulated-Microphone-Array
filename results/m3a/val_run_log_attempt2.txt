@@ -1,0 +1,54 @@
+  group 0 rt025: e=0.545 order 21 iters 2 T30 median 0.248s (-0.8%) pass=True acceptance=accepted
+  group 0 rt050: e=0.350 order 57 iters 3 T30 median 0.486s (-2.7%) pass=True acceptance=accepted
+group 0 done: 360 rows, rss 154 MiB
+  group 1 rt025: e=0.526 order 27 iters 3 T30 median 0.248s (-0.9%) pass=True acceptance=accepted
+  group 1 rt050: e=0.335 order 72 iters 4 T30 median 0.491s (-1.8%) pass=True acceptance=accepted
+group 1 done: 720 rows, rss 167 MiB
+  group 2 rt025: e=0.537 order 21 iters 1 T30 median 0.256s (+2.2%) pass=True acceptance=accepted
+  group 2 rt050: e=0.352 order 57 iters 3 T30 median 0.486s (-2.7%) pass=True acceptance=accepted
+group 2 done: 1080 rows, rss 169 MiB
+  group 3 rt025: e=0.562 order 21 iters 2 T30 median 0.249s (-0.3%) pass=True acceptance=accepted
+  group 3 rt050: e=0.362 order 57 iters 3 T30 median 0.490s (-2.1%) pass=True acceptance=accepted
+group 3 done: 1440 rows, rss 170 MiB
+  group 4 rt025: e=0.546 order 21 iters 2 T30 median 0.249s (-0.5%) pass=True acceptance=accepted
+  group 4 rt050: e=0.352 order 57 iters 3 T30 median 0.487s (-2.5%) pass=True acceptance=accepted
+group 4 done: 1800 rows, rss 157 MiB
+  group 5 rt025: e=0.539 order 21 iters 1 T30 median 0.258s (+3.2%) pass=True acceptance=accepted
+  group 5 rt050: e=0.358 order 57 iters 3 T30 median 0.490s (-2.0%) pass=True acceptance=accepted
+group 5 done: 2160 rows, rss 171 MiB
+  group 6 rt025: e=0.542 order 21 iters 2 T30 median 0.248s (-0.9%) pass=True acceptance=accepted
+  group 6 rt050: e=0.348 order 57 iters 3 T30 median 0.492s (-1.6%) pass=True acceptance=accepted
+group 6 done: 2520 rows, rss 172 MiB
+  group 7 rt025: e=0.527 order 21 iters 1 T30 median 0.248s (-0.7%) pass=True acceptance=accepted
+  group 7 rt050: e=0.337 order 57 iters 3 T30 median 0.491s (-1.8%) pass=True acceptance=accepted
+group 7 done: 2880 rows, rss 173 MiB
+  group 8 rt025: e=0.541 order 21 iters 2 T30 median 0.247s (-1.1%) pass=True acceptance=accepted
+  group 8 rt050: e=0.345 order 57 iters 3 T30 median 0.492s (-1.6%) pass=True acceptance=accepted
+group 8 done: 3240 rows, rss 174 MiB
+  group 9 rt025: e=0.546 order 27 iters 3 T30 median 0.247s (-1.3%) pass=True acceptance=accepted
+  group 9 rt050: e=0.352 order 72 iters 4 T30 median 0.487s (-2.5%) pass=True acceptance=accepted
+group 9 done: 3600 rows, rss 162 MiB
+  group 10 rt025: e=0.527 order 21 iters 2 T30 median 0.249s (-0.2%) pass=True acceptance=accepted
+  group 10 rt050: e=0.334 order 57 iters 3 T30 median 0.491s (-1.8%) pass=True acceptance=accepted
+group 10 done: 3960 rows, rss 175 MiB
+  group 11 rt025: e=0.525 order 21 iters 1 T30 median 0.256s (+2.3%) pass=True acceptance=accepted
+  group 11 rt050: e=0.344 order 57 iters 3 T30 median 0.489s (-2.3%) pass=True acceptance=accepted
+group 11 done: 4320 rows, rss 162 MiB
+{
+ "n_observations": 1080,
+ "run_wall_s": 45.27913299999999,
+ "peak_wset_mib": 319.77734375,
+ "clean_freefield_mae": {
+  "cc": 0.01695724376694348,
+  "gcc": 0.01889079237649109,
+  "srp": 0.007146432947596932,
+  "oracle": 0.004372494509363081
+ },
+ "snr_check": {
+  "n": 864,
+  "max_abs_dev_db": 9.769962616701378e-15,
+  "fullband_minus_inband_db_mean": -5.342203974094795
+ },
+ "n_invalid_rows": 0
+}
+MONITOR {"cmd": [".venv/Scripts/python.exe", "-m", "ssl_doa", "run", "--config", "configs/val.toml", "--out", "results/val"], "returncode": 0, "wall_s": 54.9128405, "available_gib_start": 5.056560516357422, "min_available_gib": 3.3450279235839844, "peak_tree_rss_mib": 317.953125, "killed": null, "limits": {"min_start_gib": 2.0, "ram_floor_gib": 1.0, "rss_limit_gib": 1.0}}

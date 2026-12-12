@@ -1,0 +1,302 @@
+checks 300  pass 300  discrepancies 0
+
+PASS  rows == 8640  8640
+PASS  unique observations == 2160  2160
+PASS  noisy observations == 1728  1728
+PASS  noiseless observations == 432  432
+PASS  methods == {cc,gcc,oracle,srp}  ['cc', 'gcc', 'oracle', 'srp']
+PASS  scenario x method rows unique  max dup 1
+PASS  identical observation IDs across methods  
+PASS  all rows split == heldout  
+PASS  groups == config groups (24)  
+PASS  primary rows cc == 1152  1152
+PASS  primary rows gcc == 1152  1152
+PASS  primary rows srp == 1152  1152
+PASS  primary design balanced: 24 groups x 8 cells x 6 directions  
+PASS  scenario columns identical across methods per observation  
+PASS  true azimuth recomputed from manifest mic/source positions  max |diff| 3.126e-13 deg
+PASS  true azimuth == manifest azimuth_array_deg  max |diff| 0.000e+00 deg
+PASS  exact TDOA (spherical, tau_ij = t_i - t_j) recomputed  max |diff| 4.995e-06 samples
+PASS  circular error recomputed (valid rows)  max |diff| 0.000e+00 deg
+PASS  penalty: valid -> error, invalid -> 180 deg  0 invalid rows, 0 violations
+PASS  invalid rows match summary.json list  0 vs 0
+PASS  group endpoints (equal weight over 8 cells) == summary.json  max |diff| 8.882e-16 deg
+PASS  equal weighting reduces to pooled mean for balanced design (cc)  4.118870080969
+PASS  equal weighting reduces to pooled mean for balanced design (gcc)  4.386809267373
+PASS  equal weighting reduces to pooled mean for balanced design (oracle)  0.004294737712
+PASS  equal weighting reduces to pooled mean for balanced design (srp)  4.097849617419
+PASS  descriptive metrics cc (mean, median, p90, p95, within-5/10, >30, invalid) == summary.json  {}
+PASS  descriptive metrics gcc (mean, median, p90, p95, within-5/10, >30, invalid) == summary.json  {}
+PASS  descriptive metrics oracle (mean, median, p90, p95, within-5/10, >30, invalid) == summary.json  {}
+PASS  descriptive metrics srp (mean, median, p90, p95, within-5/10, >30, invalid) == summary.json  {}
+PASS  srp vs cc: mae_baseline  4.118870080969322 vs 4.118870080969323
+PASS  srp vs cc: mae_candidate  4.097849617419486 vs 4.097849617419486
+PASS  srp vs cc: mean_diff_deg  0.021020463549836166 vs 0.021020463549836332
+PASS  srp vs cc: sd_diff_deg  0.7156764919933437 vs 0.7156764919933436
+PASS  srp vs cc: rel_reduction  0.005103453893085419 vs 0.005103453893085641
+PASS  srp vs cc: all 24 paired group differences  
+PASS  srp vs cc: boot_ci95_diff_deg (same algorithm, same seed)  [-0.26691516921419683, 0.29063824367759455] vs [-0.26691516921419683, 0.29063824367759483]
+PASS  srp vs cc: boot_ci95_rel_reduction (same algorithm, same seed)  [-0.06912934455576775, 0.06584940198461711] vs [-0.06912934455576752, 0.06584940198461732]
+PASS  gcc vs cc: mae_baseline  4.118870080969322 vs 4.118870080969323
+PASS  gcc vs cc: mae_candidate  4.386809267373201 vs 4.386809267373201
+PASS  gcc vs cc: mean_diff_deg  -0.26793918640387826 vs -0.2679391864038782
+PASS  gcc vs cc: sd_diff_deg  0.6206842500181778 vs 0.6206842500181778
+PASS  gcc vs cc: rel_reduction  -0.06505162365811334 vs -0.06505162365811312
+PASS  gcc vs cc: all 24 paired group differences  
+PASS  gcc vs cc: boot_ci95_diff_deg (same algorithm, same seed)  [-0.5180276969626919, -0.03787713926813533] vs [-0.5180276969626918, -0.037877139268135324]
+PASS  gcc vs cc: boot_ci95_rel_reduction (same algorithm, same seed)  [-0.13172706451899793, -0.008926702905922715] vs [-0.1317270645189977, -0.00892670290592272]
+PASS  srp vs gcc: mae_baseline  4.386809267373201 vs 4.386809267373201
+PASS  srp vs gcc: mae_candidate  4.097849617419486 vs 4.097849617419486
+PASS  srp vs gcc: mean_diff_deg  0.2889596499537144 vs 0.28895964995371454
+PASS  srp vs gcc: sd_diff_deg  0.482292020058314 vs 0.48229202005831395
+PASS  srp vs gcc: rel_reduction  0.06587011933772602 vs 0.06587011933772602
+PASS  srp vs gcc: all 24 paired group differences  
+PASS  srp vs gcc: boot_ci95_diff_deg (same algorithm, same seed)  [0.11067894436233411, 0.48720327819243864] vs [0.11067894436233439, 0.48720327819243864]
+PASS  srp vs gcc: boot_ci95_rel_reduction (same algorithm, same seed)  [0.02635426840205197, 0.10341119374135203] vs [0.02635426840205198, 0.10341119374135203]
+PASS  clean free-field MAE == summary.json  
+PASS  engineering: clean free-field MAE cc <= 0.5 deg  0.0152
+PASS  engineering: clean free-field MAE gcc <= 0.5 deg  0.0186
+PASS  engineering: clean free-field MAE srp <= 0.5 deg  0.0079
+PASS  SNR: realized in-band == target (max |dev| < 1e-6 dB)  max 1.421e-14 dB
+PASS  SNR: max |dev| == summary.json  
+PASS  SNR target labels consistent  
+PASS  calibration g0 rt025: median recomputed  
+PASS  calibration g0 rt025: truncation flags recomputed  0/0
+PASS  calibration g0 rt025: |median/target-1| <= 20% (outer acceptance limit)  +0.0358
+PASS  calibration g0 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g0 rt025: all 24 channels valid  
+PASS  calibration g0 rt050: median recomputed  
+PASS  calibration g0 rt050: truncation flags recomputed  0/0
+PASS  calibration g0 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0146
+PASS  calibration g0 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g0 rt050: all 24 channels valid  
+PASS  calibration g1 rt025: median recomputed  
+PASS  calibration g1 rt025: truncation flags recomputed  0/0
+PASS  calibration g1 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0111
+PASS  calibration g1 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g1 rt025: all 24 channels valid  
+PASS  calibration g1 rt050: median recomputed  
+PASS  calibration g1 rt050: truncation flags recomputed  0/0
+PASS  calibration g1 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0350
+PASS  calibration g1 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g1 rt050: all 24 channels valid  
+PASS  calibration g2 rt025: median recomputed  
+PASS  calibration g2 rt025: truncation flags recomputed  0/0
+PASS  calibration g2 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0175
+PASS  calibration g2 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g2 rt025: all 24 channels valid  
+PASS  calibration g2 rt050: median recomputed  
+PASS  calibration g2 rt050: truncation flags recomputed  0/0
+PASS  calibration g2 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0214
+PASS  calibration g2 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g2 rt050: all 24 channels valid  
+PASS  calibration g3 rt025: median recomputed  
+PASS  calibration g3 rt025: truncation flags recomputed  0/0
+PASS  calibration g3 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0121
+PASS  calibration g3 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g3 rt025: all 24 channels valid  
+PASS  calibration g3 rt050: median recomputed  
+PASS  calibration g3 rt050: truncation flags recomputed  0/0
+PASS  calibration g3 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0283
+PASS  calibration g3 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g3 rt050: all 24 channels valid  
+PASS  calibration g4 rt025: median recomputed  
+PASS  calibration g4 rt025: truncation flags recomputed  0/0
+PASS  calibration g4 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0192
+PASS  calibration g4 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g4 rt025: all 24 channels valid  
+PASS  calibration g4 rt050: median recomputed  
+PASS  calibration g4 rt050: truncation flags recomputed  0/0
+PASS  calibration g4 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0248
+PASS  calibration g4 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g4 rt050: all 24 channels valid  
+PASS  calibration g5 rt025: median recomputed  
+PASS  calibration g5 rt025: truncation flags recomputed  0/0
+PASS  calibration g5 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0102
+PASS  calibration g5 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g5 rt025: all 24 channels valid  
+PASS  calibration g5 rt050: median recomputed  
+PASS  calibration g5 rt050: truncation flags recomputed  0/0
+PASS  calibration g5 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0231
+PASS  calibration g5 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g5 rt050: all 24 channels valid  
+PASS  calibration g6 rt025: median recomputed  
+PASS  calibration g6 rt025: truncation flags recomputed  0/0
+PASS  calibration g6 rt025: |median/target-1| <= 20% (outer acceptance limit)  +0.0364
+PASS  calibration g6 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g6 rt025: all 24 channels valid  
+PASS  calibration g6 rt050: median recomputed  
+PASS  calibration g6 rt050: truncation flags recomputed  0/0
+PASS  calibration g6 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0269
+PASS  calibration g6 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g6 rt050: all 24 channels valid  
+PASS  calibration g7 rt025: median recomputed  
+PASS  calibration g7 rt025: truncation flags recomputed  0/0
+PASS  calibration g7 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0105
+PASS  calibration g7 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g7 rt025: all 24 channels valid  
+PASS  calibration g7 rt050: median recomputed  
+PASS  calibration g7 rt050: truncation flags recomputed  0/0
+PASS  calibration g7 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0295
+PASS  calibration g7 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g7 rt050: all 24 channels valid  
+PASS  calibration g8 rt025: median recomputed  
+PASS  calibration g8 rt025: truncation flags recomputed  0/0
+PASS  calibration g8 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0090
+PASS  calibration g8 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g8 rt025: all 24 channels valid  
+PASS  calibration g8 rt050: median recomputed  
+PASS  calibration g8 rt050: truncation flags recomputed  0/0
+PASS  calibration g8 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0194
+PASS  calibration g8 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g8 rt050: all 24 channels valid  
+PASS  calibration g9 rt025: median recomputed  
+PASS  calibration g9 rt025: truncation flags recomputed  0/0
+PASS  calibration g9 rt025: |median/target-1| <= 20% (outer acceptance limit)  +0.0078
+PASS  calibration g9 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g9 rt025: all 24 channels valid  
+PASS  calibration g9 rt050: median recomputed  
+PASS  calibration g9 rt050: truncation flags recomputed  0/0
+PASS  calibration g9 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0263
+PASS  calibration g9 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g9 rt050: all 24 channels valid  
+PASS  calibration g10 rt025: median recomputed  
+PASS  calibration g10 rt025: truncation flags recomputed  0/0
+PASS  calibration g10 rt025: |median/target-1| <= 20% (outer acceptance limit)  +0.0295
+PASS  calibration g10 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g10 rt025: all 24 channels valid  
+PASS  calibration g10 rt050: median recomputed  
+PASS  calibration g10 rt050: truncation flags recomputed  0/0
+PASS  calibration g10 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0172
+PASS  calibration g10 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g10 rt050: all 24 channels valid  
+PASS  calibration g11 rt025: median recomputed  
+PASS  calibration g11 rt025: truncation flags recomputed  0/0
+PASS  calibration g11 rt025: |median/target-1| <= 20% (outer acceptance limit)  +0.0313
+PASS  calibration g11 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g11 rt025: all 24 channels valid  
+PASS  calibration g11 rt050: median recomputed  
+PASS  calibration g11 rt050: truncation flags recomputed  0/0
+PASS  calibration g11 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0158
+PASS  calibration g11 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g11 rt050: all 24 channels valid  
+PASS  calibration g12 rt025: median recomputed  
+PASS  calibration g12 rt025: truncation flags recomputed  0/0
+PASS  calibration g12 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0137
+PASS  calibration g12 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g12 rt025: all 24 channels valid  
+PASS  calibration g12 rt050: median recomputed  
+PASS  calibration g12 rt050: truncation flags recomputed  0/0
+PASS  calibration g12 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0282
+PASS  calibration g12 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g12 rt050: all 24 channels valid  
+PASS  calibration g13 rt025: median recomputed  
+PASS  calibration g13 rt025: truncation flags recomputed  0/0
+PASS  calibration g13 rt025: |median/target-1| <= 20% (outer acceptance limit)  +0.0382
+PASS  calibration g13 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g13 rt025: all 24 channels valid  
+PASS  calibration g13 rt050: median recomputed  
+PASS  calibration g13 rt050: truncation flags recomputed  0/0
+PASS  calibration g13 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0210
+PASS  calibration g13 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g13 rt050: all 24 channels valid  
+PASS  calibration g14 rt025: median recomputed  
+PASS  calibration g14 rt025: truncation flags recomputed  0/0
+PASS  calibration g14 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0185
+PASS  calibration g14 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g14 rt025: all 24 channels valid  
+PASS  calibration g14 rt050: median recomputed  
+PASS  calibration g14 rt050: truncation flags recomputed  0/0
+PASS  calibration g14 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0235
+PASS  calibration g14 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g14 rt050: all 24 channels valid  
+PASS  calibration g15 rt025: median recomputed  
+PASS  calibration g15 rt025: truncation flags recomputed  0/0
+PASS  calibration g15 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0130
+PASS  calibration g15 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g15 rt025: all 24 channels valid  
+PASS  calibration g15 rt050: median recomputed  
+PASS  calibration g15 rt050: truncation flags recomputed  0/0
+PASS  calibration g15 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0225
+PASS  calibration g15 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g15 rt050: all 24 channels valid  
+PASS  calibration g16 rt025: median recomputed  
+PASS  calibration g16 rt025: truncation flags recomputed  0/0
+PASS  calibration g16 rt025: |median/target-1| <= 20% (outer acceptance limit)  +0.0076
+PASS  calibration g16 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g16 rt025: all 24 channels valid  
+PASS  calibration g16 rt050: median recomputed  
+PASS  calibration g16 rt050: truncation flags recomputed  0/0
+PASS  calibration g16 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0157
+PASS  calibration g16 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g16 rt050: all 24 channels valid  
+PASS  calibration g17 rt025: median recomputed  
+PASS  calibration g17 rt025: truncation flags recomputed  0/0
+PASS  calibration g17 rt025: |median/target-1| <= 20% (outer acceptance limit)  +0.0355
+PASS  calibration g17 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g17 rt025: all 24 channels valid  
+PASS  calibration g17 rt050: median recomputed  
+PASS  calibration g17 rt050: truncation flags recomputed  0/0
+PASS  calibration g17 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0091
+PASS  calibration g17 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g17 rt050: all 24 channels valid  
+PASS  calibration g18 rt025: median recomputed  
+PASS  calibration g18 rt025: truncation flags recomputed  0/0
+PASS  calibration g18 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0066
+PASS  calibration g18 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g18 rt025: all 24 channels valid  
+PASS  calibration g18 rt050: median recomputed  
+PASS  calibration g18 rt050: truncation flags recomputed  0/0
+PASS  calibration g18 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0206
+PASS  calibration g18 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g18 rt050: all 24 channels valid  
+PASS  calibration g19 rt025: median recomputed  
+PASS  calibration g19 rt025: truncation flags recomputed  0/0
+PASS  calibration g19 rt025: |median/target-1| <= 20% (outer acceptance limit)  +0.0172
+PASS  calibration g19 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g19 rt025: all 24 channels valid  
+PASS  calibration g19 rt050: median recomputed  
+PASS  calibration g19 rt050: truncation flags recomputed  0/0
+PASS  calibration g19 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0176
+PASS  calibration g19 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g19 rt050: all 24 channels valid  
+PASS  calibration g20 rt025: median recomputed  
+PASS  calibration g20 rt025: truncation flags recomputed  0/0
+PASS  calibration g20 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0136
+PASS  calibration g20 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g20 rt025: all 24 channels valid  
+PASS  calibration g20 rt050: median recomputed  
+PASS  calibration g20 rt050: truncation flags recomputed  0/0
+PASS  calibration g20 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0285
+PASS  calibration g20 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g20 rt050: all 24 channels valid  
+PASS  calibration g21 rt025: median recomputed  
+PASS  calibration g21 rt025: truncation flags recomputed  0/0
+PASS  calibration g21 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0051
+PASS  calibration g21 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g21 rt025: all 24 channels valid  
+PASS  calibration g21 rt050: median recomputed  
+PASS  calibration g21 rt050: truncation flags recomputed  0/0
+PASS  calibration g21 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0284
+PASS  calibration g21 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g21 rt050: all 24 channels valid  
+PASS  calibration g22 rt025: median recomputed  
+PASS  calibration g22 rt025: truncation flags recomputed  0/0
+PASS  calibration g22 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0119
+PASS  calibration g22 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g22 rt025: all 24 channels valid  
+PASS  calibration g22 rt050: median recomputed  
+PASS  calibration g22 rt050: truncation flags recomputed  0/0
+PASS  calibration g22 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0185
+PASS  calibration g22 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g22 rt050: all 24 channels valid  
+PASS  calibration g23 rt025: median recomputed  
+PASS  calibration g23 rt025: truncation flags recomputed  0/0
+PASS  calibration g23 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0156
+PASS  calibration g23 rt025: acceptance status consistent (accepted)  accepted
+PASS  calibration g23 rt025: all 24 channels valid  
+PASS  calibration g23 rt050: median recomputed  
+PASS  calibration g23 rt050: truncation flags recomputed  0/0
+PASS  calibration g23 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0247
+PASS  calibration g23 rt050: acceptance status consistent (accepted)  accepted
+PASS  calibration g23 rt050: all 24 channels valid  

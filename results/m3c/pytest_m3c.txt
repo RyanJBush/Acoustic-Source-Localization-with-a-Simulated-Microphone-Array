@@ -1,0 +1,329 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.5, pytest-8.4.1, pluggy-1.7.0 -- <repo>\.venv\Scripts\python.exe
+rootdir: <repo>
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 154 items
+
+tests/test_cli_bench.py::test_cli_demo_runs_and_localizes PASSED         [  0%]
+tests/test_cli_bench.py::test_timing_units_and_monotonic_clock PASSED    [  1%]
+tests/test_cli_bench.py::test_benchmark_structure_on_tiny_input PASSED   [  1%]
+tests/test_estimators.py::test_fft_correlation_equals_direct_linear_correlation_unmasked PASSED [  2%]
+tests/test_estimators.py::test_band_correlation_equals_independently_masked_circular_correlation PASSED [  3%]
+tests/test_estimators.py::test_correlation_lag_sign[cc] PASSED           [  3%]
+tests/test_estimators.py::test_correlation_lag_sign[gcc] PASSED          [  4%]
+tests/test_estimators.py::test_fractional_delay_recovery_noiseless_fixture[cc] PASSED [  5%]
+tests/test_estimators.py::test_fractional_delay_recovery_noiseless_fixture[gcc] PASSED [  5%]
+tests/test_estimators.py::test_infeasible_peak_is_not_reported_at_boundary PASSED [  6%]
+tests/test_estimators.py::test_valid_near_boundary_delay_is_retained PASSED [  7%]
+tests/test_estimators.py::test_only_infeasible_peak_gives_flagged_boundary_maximum PASSED [  7%]
+tests/test_estimators.py::test_phat_zero_energy_bins_and_pairs PASSED    [  8%]
+tests/test_estimators.py::test_invalid_inputs_never_become_valid_predictions[cc] PASSED [  9%]
+tests/test_estimators.py::test_invalid_inputs_never_become_valid_predictions[gcc] PASSED [  9%]
+tests/test_estimators.py::test_invalid_inputs_never_become_valid_predictions[srp] PASSED [ 10%]
+tests/test_estimators.py::test_identical_channels_give_undefined_ls_direction PASSED [ 11%]
+tests/test_estimators.py::test_srp_matches_independent_beamformer_power_reference PASSED [ 11%]
+tests/test_estimators.py::test_srp_steering_sign_and_circular_refinement[0.0] PASSED [ 12%]
+tests/test_estimators.py::test_srp_steering_sign_and_circular_refinement[0.3] PASSED [ 12%]
+tests/test_estimators.py::test_srp_steering_sign_and_circular_refinement[359.6] PASSED [ 13%]
+tests/test_estimators.py::test_srp_steering_sign_and_circular_refinement[123.4] PASSED [ 14%]
+tests/test_estimators.py::test_srp_steering_sign_and_circular_refinement[180.0] PASSED [ 14%]
+tests/test_estimators.py::test_srp_steering_sign_and_circular_refinement[271.7] PASSED [ 15%]
+tests/test_estimators.py::test_srp_flat_objective_and_tie_rules PASSED   [ 16%]
+tests/test_estimators.py::test_clean_freefield_end_to_end_accuracy PASSED [ 16%]
+tests/test_estimators.py::test_deterministic_outputs PASSED              [ 17%]
+tests/test_freefield.py::test_fft_delay_matches_independent_fir_in_band PASSED [ 18%]
+tests/test_freefield.py::test_integer_delay_is_exact PASSED              [ 18%]
+tests/test_freefield.py::test_no_circular_wrap_of_delayed_tail PASSED    [ 19%]
+tests/test_freefield.py::test_freefield_simulation_amplitude_and_timing PASSED [ 20%]
+tests/test_geometry.py::test_pair_order_spacings_and_gram_matrix PASSED  [ 20%]
+tests/test_geometry.py::test_max_delays_match_milestone_0b PASSED        [ 21%]
+tests/test_geometry.py::test_tdoa_sign_examples[0.0-pair0-233.189] PASSED [ 22%]
+tests/test_geometry.py::test_tdoa_sign_examples[0.0-pair1--233.189] PASSED [ 22%]
+tests/test_geometry.py::test_tdoa_sign_examples[0.0-pair2-0.0] PASSED    [ 23%]
+tests/test_geometry.py::test_tdoa_sign_examples[45.0-pair3-0.0] PASSED   [ 24%]
+tests/test_geometry.py::test_antisymmetry_additivity_and_farfield_consistency PASSED [ 24%]
+tests/test_geometry.py::test_physical_bound_holds_for_random_sources PASSED [ 25%]
+tests/test_geometry.py::test_ls_recovers_plane_wave_azimuth_exactly PASSED [ 25%]
+tests/test_geometry.py::test_oracle_bias_with_exact_spherical_tdoa PASSED [ 26%]
+tests/test_geometry.py::test_undefined_direction_is_invalid_not_zero_degrees PASSED [ 27%]
+tests/test_geometry.py::test_degenerate_geometry_rejected PASSED         [ 27%]
+tests/test_geometry.py::test_circular_error[359-1-2] PASSED              [ 28%]
+tests/test_geometry.py::test_circular_error[0-180-180] PASSED            [ 29%]
+tests/test_geometry.py::test_circular_error[90-270-180] PASSED           [ 29%]
+tests/test_geometry.py::test_circular_error[10-10-0] PASSED              [ 30%]
+tests/test_geometry.py::test_circular_error[-5-5-10] PASSED              [ 31%]
+tests/test_geometry.py::test_circular_error[720.5-0-0.5] PASSED          [ 31%]
+tests/test_geometry.py::test_world_positions_preserve_distances PASSED   [ 32%]
+tests/test_m2b.py::test_acceptance_within_5pct_accepts PASSED            [ 33%]
+tests/test_m2b.py::test_acceptance_5_to_20pct_accepts_with_warning PASSED [ 33%]
+tests/test_m2b.py::test_acceptance_beyond_20pct_stops[0.61] PASSED       [ 34%]
+tests/test_m2b.py::test_acceptance_beyond_20pct_stops[0.39] PASSED       [ 35%]
+tests/test_m2b.py::test_acceptance_beyond_20pct_stops[nan] PASSED        [ 35%]
+tests/test_m2b.py::test_acceptance_invalid_or_truncated_channel_stops[kw0] PASSED [ 36%]
+tests/test_m2b.py::test_acceptance_invalid_or_truncated_channel_stops[kw1] PASSED [ 37%]
+tests/test_m2b.py::test_calibration_failure_after_max_iterations_stops PASSED [ 37%]
+tests/test_m2b.py::test_calibration_nonconvergent_within_20pct_warns PASSED [ 38%]
+tests/test_m2b.py::test_calibration_converged_accepts PASSED             [ 38%]
+tests/test_m2b.py::test_truncation_at_order_limit_stops PASSED           [ 39%]
+tests/test_m2b.py::test_high_order_rir_refused_below_2gib PASSED         [ 40%]
+tests/test_m2b.py::test_any_rir_refused_below_emergency_floor PASSED     [ 40%]
+tests/test_m2b.py::test_gate_runs_before_every_rir_including_escalation PASSED [ 41%]
+tests/test_m2b.py::test_demo_room_path_goes_through_gate PASSED          [ 42%]
+tests/test_m2b.py::test_monitor_wrapper_refuses_start_below_threshold PASSED [ 42%]
+tests/test_m2b.py::test_monitor_wrapper_rejects_looser_start_threshold PASSED [ 43%]
+tests/test_m2b.py::test_zero_baseline_threshold PASSED                   [ 44%]
+tests/test_m2b.py::test_bootstrap_relative_ci_undefined_with_near_zero_baseline_resamples PASSED [ 44%]
+tests/test_m2b.py::test_bootstrap_unchanged_for_regular_baseline PASSED  [ 45%]
+tests/test_m2b.py::test_inband_descriptors_finite_on_exponential_decay PASSED [ 46%]
+tests/test_m2b.py::test_inband_descriptors_undefined_are_explicit PASSED [ 46%]
+tests/test_m2b.py::test_dev_always_permitted PASSED                      [ 47%]
+tests/test_m2b.py::test_locked_without_authorization[val] PASSED         [ 48%]
+tests/test_m2b.py::test_locked_without_authorization[heldout] PASSED     [ 48%]
+tests/test_m2b.py::test_locked_without_authorization[bogus] PASSED       [ 49%]
+tests/test_m2b.py::test_val_permitted_with_valid_freeze1 PASSED          [ 50%]
+tests/test_m2b.py::test_refused_when_frozen_file_modified PASSED         [ 50%]
+tests/test_m2b.py::test_refused_when_binary_frozen_file_modified PASSED  [ 51%]
+tests/test_m2b.py::test_crlf_manifest_checkout_still_authorizes PASSED   [ 51%]
+tests/test_m2b.py::test_crlf_checkout_does_not_break_text_integrity PASSED [ 52%]
+tests/test_m2b.py::test_refused_on_bad_record[override0-SHA-256] PASSED  [ 53%]
+tests/test_m2b.py::test_refused_on_bad_record[override1-not a clean] PASSED [ 53%]
+tests/test_m2b.py::test_refused_on_bad_record[override2-invalid record] PASSED [ 54%]
+tests/test_m2b.py::test_refused_on_bad_record[override3-invalid record] PASSED [ 55%]
+tests/test_m2b.py::test_refused_when_manifest_incomplete PASSED          [ 55%]
+tests/test_m2b.py::test_real_repository_val_and_heldout_locked FAILED    [ 56%]
+tests/test_m2b.py::test_cli_has_no_split_bypass_option PASSED            [ 57%]
+tests/test_m2b.py::test_empty_manifest_rejected PASSED                   [ 57%]
+tests/test_m2b.py::test_incomplete_manifest_with_false_empty_lists_rejected PASSED [ 58%]
+tests/test_m2b.py::test_recorded_hash_must_match_freeze_commit_blob PASSED [ 59%]
+tests/test_m2b.py::test_unexpected_addition_under_frozen_dirs_rejected PASSED [ 59%]
+tests/test_m2b.py::test_uncommitted_authorization_rejected PASSED        [ 60%]
+tests/test_m2b.py::test_missing_evidence_path_is_reported_missing PASSED [ 61%]
+tests/test_m2b.py::test_freeze2_must_reference_freeze1 PASSED            [ 61%]
+tests/test_m2b.py::test_freeze2_must_preserve_scientific_inventory PASSED [ 62%]
+tests/test_m2b.py::test_freeze2_valid_lineage_accepted PASSED            [ 62%]
+tests/test_m2b.py::test_supplied_config_must_equal_frozen_config PASSED  [ 63%]
+tests/test_m2b.py::test_benchmark_raw_records_complete_unique_and_rotated PASSED [ 64%]
+tests/test_pilot_monitor.py::test_monitored_worker_returns_large_result_and_real_rss PASSED [ 64%]
+tests/test_resources.py::test_policy_constants PASSED                    [ 65%]
+tests/test_resources.py::test_looser_limits_rejected[kw0] PASSED         [ 66%]
+tests/test_resources.py::test_looser_limits_rejected[kw1] PASSED         [ 66%]
+tests/test_resources.py::test_looser_limits_rejected[kw2] PASSED         [ 67%]
+tests/test_resources.py::test_room_order_cap_above_policy_rejected_before_any_simulation PASSED [ 68%]
+tests/test_resources.py::test_shipped_configs_respect_policy[smoke.toml] PASSED [ 68%]
+tests/test_resources.py::test_shipped_configs_respect_policy[dev.toml] PASSED [ 69%]
+tests/test_resources.py::test_enforce_start_refuses_high_order_when_threshold_unmet PASSED [ 70%]
+tests/test_resources.py::test_pilot_refuses_loosened_threshold_and_orders_above_72 PASSED [ 70%]
+tests/test_resources.py::test_monitor_wrapper_refuses_looser_limits PASSED [ 71%]
+tests/test_room.py::test_constants_and_global_delay PASSED               [ 72%]
+tests/test_room.py::test_anechoic_direct_path_timing_and_amplitude PASSED [ 72%]
+tests/test_room.py::test_first_order_reflections_match_image_model PASSED [ 73%]
+tests/test_room.py::test_room_anechoic_observation_matches_analytical_simulator PASSED [ 74%]
+tests/test_room.py::test_rir_is_deterministic PASSED                     [ 74%]
+tests/test_room.py::test_first_missing_reflection_geometry PASSED        [ 75%]
+tests/test_room.py::test_schroeder_t30_on_synthetic_exponential PASSED   [ 75%]
+tests/test_room.py::test_steady_state_guard PASSED                       [ 76%]
+tests/test_room.py::test_absorption_calibration_reaches_measured_t30_without_truncation PASSED [ 77%]
+tests/test_room.py::test_start_order_is_used_and_truncation_escalates PASSED [ 77%]
+tests/test_scenarios.py::test_group_generation_is_deterministic PASSED   [ 78%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[0] PASSED [ 79%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[1] PASSED [ 79%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[2] PASSED [ 80%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[3] PASSED [ 81%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[4] PASSED [ 81%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[5] PASSED [ 82%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[6] PASSED [ 83%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[7] PASSED [ 83%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[8] PASSED [ 84%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[9] PASSED [ 85%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[10] PASSED [ 85%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[11] PASSED [ 86%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[12] PASSED [ 87%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[13] PASSED [ 87%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[14] PASSED [ 88%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[15] PASSED [ 88%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[16] PASSED [ 89%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[17] PASSED [ 90%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[18] PASSED [ 90%]
+tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[19] PASSED [ 91%]
+tests/test_scenarios.py::test_val_and_heldout_are_locked PASSED          [ 92%]
+tests/test_scenarios.py::test_former_config_bypass_no_longer_unlocks PASSED [ 92%]
+tests/test_scenarios.py::test_split_and_group_streams_differ PASSED      [ 93%]
+tests/test_signals.py::test_bandenergy_bins_and_parseval PASSED          [ 94%]
+tests/test_signals.py::test_inband_energy_matches_independent_two_sided_sum PASSED [ 94%]
+tests/test_signals.py::test_snr_scaling_exact_and_independently_recomputed PASSED [ 95%]
+tests/test_signals.py::test_fullband_differs_from_inband_for_white_noise PASSED [ 96%]
+tests/test_signals.py::test_seed_namespaces_independent_and_reproducible PASSED [ 96%]
+tests/test_signals.py::test_source_spectra PASSED                        [ 97%]
+tests/test_stats.py::test_relative_reduction_definition PASSED           [ 98%]
+tests/test_stats.py::test_group_endpoint_weights_cells_equally PASSED    [ 98%]
+tests/test_stats.py::test_group_endpoint_rejects_missing_cells PASSED    [ 99%]
+tests/test_stats.py::test_paired_contrast_known_values_and_determinism PASSED [100%]
+
+================================== FAILURES ===================================
+_________________ test_real_repository_val_and_heldout_locked _________________
+
+    def test_real_repository_val_and_heldout_locked():
+        for split in ("val", "heldout"):
+>           with pytest.raises(FZ.SplitAuthorizationError):
+E           Failed: DID NOT RAISE <class 'ssl_doa.freeze.SplitAuthorizationError'>
+
+tests\test_m2b.py:310: Failed
+=================================== PASSES ====================================
+=========================== short test summary info ===========================
+PASSED tests/test_cli_bench.py::test_cli_demo_runs_and_localizes
+PASSED tests/test_cli_bench.py::test_timing_units_and_monotonic_clock
+PASSED tests/test_cli_bench.py::test_benchmark_structure_on_tiny_input
+PASSED tests/test_estimators.py::test_fft_correlation_equals_direct_linear_correlation_unmasked
+PASSED tests/test_estimators.py::test_band_correlation_equals_independently_masked_circular_correlation
+PASSED tests/test_estimators.py::test_correlation_lag_sign[cc]
+PASSED tests/test_estimators.py::test_correlation_lag_sign[gcc]
+PASSED tests/test_estimators.py::test_fractional_delay_recovery_noiseless_fixture[cc]
+PASSED tests/test_estimators.py::test_fractional_delay_recovery_noiseless_fixture[gcc]
+PASSED tests/test_estimators.py::test_infeasible_peak_is_not_reported_at_boundary
+PASSED tests/test_estimators.py::test_valid_near_boundary_delay_is_retained
+PASSED tests/test_estimators.py::test_only_infeasible_peak_gives_flagged_boundary_maximum
+PASSED tests/test_estimators.py::test_phat_zero_energy_bins_and_pairs
+PASSED tests/test_estimators.py::test_invalid_inputs_never_become_valid_predictions[cc]
+PASSED tests/test_estimators.py::test_invalid_inputs_never_become_valid_predictions[gcc]
+PASSED tests/test_estimators.py::test_invalid_inputs_never_become_valid_predictions[srp]
+PASSED tests/test_estimators.py::test_identical_channels_give_undefined_ls_direction
+PASSED tests/test_estimators.py::test_srp_matches_independent_beamformer_power_reference
+PASSED tests/test_estimators.py::test_srp_steering_sign_and_circular_refinement[0.0]
+PASSED tests/test_estimators.py::test_srp_steering_sign_and_circular_refinement[0.3]
+PASSED tests/test_estimators.py::test_srp_steering_sign_and_circular_refinement[359.6]
+PASSED tests/test_estimators.py::test_srp_steering_sign_and_circular_refinement[123.4]
+PASSED tests/test_estimators.py::test_srp_steering_sign_and_circular_refinement[180.0]
+PASSED tests/test_estimators.py::test_srp_steering_sign_and_circular_refinement[271.7]
+PASSED tests/test_estimators.py::test_srp_flat_objective_and_tie_rules
+PASSED tests/test_estimators.py::test_clean_freefield_end_to_end_accuracy
+PASSED tests/test_estimators.py::test_deterministic_outputs
+PASSED tests/test_freefield.py::test_fft_delay_matches_independent_fir_in_band
+PASSED tests/test_freefield.py::test_integer_delay_is_exact
+PASSED tests/test_freefield.py::test_no_circular_wrap_of_delayed_tail
+PASSED tests/test_freefield.py::test_freefield_simulation_amplitude_and_timing
+PASSED tests/test_geometry.py::test_pair_order_spacings_and_gram_matrix
+PASSED tests/test_geometry.py::test_max_delays_match_milestone_0b
+PASSED tests/test_geometry.py::test_tdoa_sign_examples[0.0-pair0-233.189]
+PASSED tests/test_geometry.py::test_tdoa_sign_examples[0.0-pair1--233.189]
+PASSED tests/test_geometry.py::test_tdoa_sign_examples[0.0-pair2-0.0]
+PASSED tests/test_geometry.py::test_tdoa_sign_examples[45.0-pair3-0.0]
+PASSED tests/test_geometry.py::test_antisymmetry_additivity_and_farfield_consistency
+PASSED tests/test_geometry.py::test_physical_bound_holds_for_random_sources
+PASSED tests/test_geometry.py::test_ls_recovers_plane_wave_azimuth_exactly
+PASSED tests/test_geometry.py::test_oracle_bias_with_exact_spherical_tdoa
+PASSED tests/test_geometry.py::test_undefined_direction_is_invalid_not_zero_degrees
+PASSED tests/test_geometry.py::test_degenerate_geometry_rejected
+PASSED tests/test_geometry.py::test_circular_error[359-1-2]
+PASSED tests/test_geometry.py::test_circular_error[0-180-180]
+PASSED tests/test_geometry.py::test_circular_error[90-270-180]
+PASSED tests/test_geometry.py::test_circular_error[10-10-0]
+PASSED tests/test_geometry.py::test_circular_error[-5-5-10]
+PASSED tests/test_geometry.py::test_circular_error[720.5-0-0.5]
+PASSED tests/test_geometry.py::test_world_positions_preserve_distances
+PASSED tests/test_m2b.py::test_acceptance_within_5pct_accepts
+PASSED tests/test_m2b.py::test_acceptance_5_to_20pct_accepts_with_warning
+PASSED tests/test_m2b.py::test_acceptance_beyond_20pct_stops[0.61]
+PASSED tests/test_m2b.py::test_acceptance_beyond_20pct_stops[0.39]
+PASSED tests/test_m2b.py::test_acceptance_beyond_20pct_stops[nan]
+PASSED tests/test_m2b.py::test_acceptance_invalid_or_truncated_channel_stops[kw0]
+PASSED tests/test_m2b.py::test_acceptance_invalid_or_truncated_channel_stops[kw1]
+PASSED tests/test_m2b.py::test_calibration_failure_after_max_iterations_stops
+PASSED tests/test_m2b.py::test_calibration_nonconvergent_within_20pct_warns
+PASSED tests/test_m2b.py::test_calibration_converged_accepts
+PASSED tests/test_m2b.py::test_truncation_at_order_limit_stops
+PASSED tests/test_m2b.py::test_high_order_rir_refused_below_2gib
+PASSED tests/test_m2b.py::test_any_rir_refused_below_emergency_floor
+PASSED tests/test_m2b.py::test_gate_runs_before_every_rir_including_escalation
+PASSED tests/test_m2b.py::test_demo_room_path_goes_through_gate
+PASSED tests/test_m2b.py::test_monitor_wrapper_refuses_start_below_threshold
+PASSED tests/test_m2b.py::test_monitor_wrapper_rejects_looser_start_threshold
+PASSED tests/test_m2b.py::test_zero_baseline_threshold
+PASSED tests/test_m2b.py::test_bootstrap_relative_ci_undefined_with_near_zero_baseline_resamples
+PASSED tests/test_m2b.py::test_bootstrap_unchanged_for_regular_baseline
+PASSED tests/test_m2b.py::test_inband_descriptors_finite_on_exponential_decay
+PASSED tests/test_m2b.py::test_inband_descriptors_undefined_are_explicit
+PASSED tests/test_m2b.py::test_dev_always_permitted
+PASSED tests/test_m2b.py::test_locked_without_authorization[val]
+PASSED tests/test_m2b.py::test_locked_without_authorization[heldout]
+PASSED tests/test_m2b.py::test_locked_without_authorization[bogus]
+PASSED tests/test_m2b.py::test_val_permitted_with_valid_freeze1
+PASSED tests/test_m2b.py::test_refused_when_frozen_file_modified
+PASSED tests/test_m2b.py::test_refused_when_binary_frozen_file_modified
+PASSED tests/test_m2b.py::test_crlf_manifest_checkout_still_authorizes
+PASSED tests/test_m2b.py::test_crlf_checkout_does_not_break_text_integrity
+PASSED tests/test_m2b.py::test_refused_on_bad_record[override0-SHA-256]
+PASSED tests/test_m2b.py::test_refused_on_bad_record[override1-not a clean]
+PASSED tests/test_m2b.py::test_refused_on_bad_record[override2-invalid record]
+PASSED tests/test_m2b.py::test_refused_on_bad_record[override3-invalid record]
+PASSED tests/test_m2b.py::test_refused_when_manifest_incomplete
+PASSED tests/test_m2b.py::test_cli_has_no_split_bypass_option
+PASSED tests/test_m2b.py::test_empty_manifest_rejected
+PASSED tests/test_m2b.py::test_incomplete_manifest_with_false_empty_lists_rejected
+PASSED tests/test_m2b.py::test_recorded_hash_must_match_freeze_commit_blob
+PASSED tests/test_m2b.py::test_unexpected_addition_under_frozen_dirs_rejected
+PASSED tests/test_m2b.py::test_uncommitted_authorization_rejected
+PASSED tests/test_m2b.py::test_missing_evidence_path_is_reported_missing
+PASSED tests/test_m2b.py::test_freeze2_must_reference_freeze1
+PASSED tests/test_m2b.py::test_freeze2_must_preserve_scientific_inventory
+PASSED tests/test_m2b.py::test_freeze2_valid_lineage_accepted
+PASSED tests/test_m2b.py::test_supplied_config_must_equal_frozen_config
+PASSED tests/test_m2b.py::test_benchmark_raw_records_complete_unique_and_rotated
+PASSED tests/test_pilot_monitor.py::test_monitored_worker_returns_large_result_and_real_rss
+PASSED tests/test_resources.py::test_policy_constants
+PASSED tests/test_resources.py::test_looser_limits_rejected[kw0]
+PASSED tests/test_resources.py::test_looser_limits_rejected[kw1]
+PASSED tests/test_resources.py::test_looser_limits_rejected[kw2]
+PASSED tests/test_resources.py::test_room_order_cap_above_policy_rejected_before_any_simulation
+PASSED tests/test_resources.py::test_shipped_configs_respect_policy[smoke.toml]
+PASSED tests/test_resources.py::test_shipped_configs_respect_policy[dev.toml]
+PASSED tests/test_resources.py::test_enforce_start_refuses_high_order_when_threshold_unmet
+PASSED tests/test_resources.py::test_pilot_refuses_loosened_threshold_and_orders_above_72
+PASSED tests/test_resources.py::test_monitor_wrapper_refuses_looser_limits
+PASSED tests/test_room.py::test_constants_and_global_delay
+PASSED tests/test_room.py::test_anechoic_direct_path_timing_and_amplitude
+PASSED tests/test_room.py::test_first_order_reflections_match_image_model
+PASSED tests/test_room.py::test_room_anechoic_observation_matches_analytical_simulator
+PASSED tests/test_room.py::test_rir_is_deterministic
+PASSED tests/test_room.py::test_first_missing_reflection_geometry
+PASSED tests/test_room.py::test_schroeder_t30_on_synthetic_exponential
+PASSED tests/test_room.py::test_steady_state_guard
+PASSED tests/test_room.py::test_absorption_calibration_reaches_measured_t30_without_truncation
+PASSED tests/test_room.py::test_start_order_is_used_and_truncation_escalates
+PASSED tests/test_scenarios.py::test_group_generation_is_deterministic
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[0]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[1]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[2]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[3]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[4]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[5]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[6]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[7]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[8]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[9]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[10]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[11]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[12]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[13]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[14]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[15]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[16]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[17]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[18]
+PASSED tests/test_scenarios.py::test_groups_are_geometrically_valid_and_balanced[19]
+PASSED tests/test_scenarios.py::test_val_and_heldout_are_locked
+PASSED tests/test_scenarios.py::test_former_config_bypass_no_longer_unlocks
+PASSED tests/test_scenarios.py::test_split_and_group_streams_differ
+PASSED tests/test_signals.py::test_bandenergy_bins_and_parseval
+PASSED tests/test_signals.py::test_inband_energy_matches_independent_two_sided_sum
+PASSED tests/test_signals.py::test_snr_scaling_exact_and_independently_recomputed
+PASSED tests/test_signals.py::test_fullband_differs_from_inband_for_white_noise
+PASSED tests/test_signals.py::test_seed_namespaces_independent_and_reproducible
+PASSED tests/test_signals.py::test_source_spectra
+PASSED tests/test_stats.py::test_relative_reduction_definition
+PASSED tests/test_stats.py::test_group_endpoint_weights_cells_equally
+PASSED tests/test_stats.py::test_group_endpoint_rejects_missing_cells
+PASSED tests/test_stats.py::test_paired_contrast_known_values_and_determinism
+FAILED tests/test_m2b.py::test_real_repository_val_and_heldout_locked - Faile...
+======================= 1 failed, 153 passed in 15.37s ========================
+pytest exit 1

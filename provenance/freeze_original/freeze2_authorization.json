@@ -1,0 +1,22 @@
+{
+ "stage": "freeze2",
+ "freeze_commit": "273b0de0de23d5102487a891cd0829e929bfc0a6",
+ "manifest_path": "freeze/freeze2_manifest.json",
+ "manifest_sha256": "569553073b5af0a117c6ff553de0b17f800f2bbae3e544227c25c0b64d62b3ba",
+ "manifest_sha256_raw": "569553073b5af0a117c6ff553de0b17f800f2bbae3e544227c25c0b64d62b3ba",
+ "freeze1_manifest_sha256": "1fbadc434ba745ccde8530c8d7116e77ea36b44eaf830fad8f4991f167545cb9",
+ "freeze1_commit": "1ca99fb82c10a31a85d4242e2df46219ffa1f9bc",
+ "approved_by": "independent reviewer (ChatGPT), relayed by the project owner",
+ "approval_reference": "M3B Freeze 2 review (m3b_freeze2_review_v2.zip, sha256 91f1537d5d429639c011497004d0b721c2222b2cc82df72911e7bdb0e4d2ee3f): GO for Freeze 2 and the single held-out run, conditional on local verification of all 115 manifest entries (passed: results/m3c/freeze2_precheck.txt); candidate commit 273b0de approved; manifest sha256 569553073b5a...; Freeze 1 manifest 1fbadc434ba7...; frozen test_real_repository_val_and_heldout_locked kept unchanged (known state-dependent failure)",
+ "approved_on": "2026-12-11",
+ "tag": "freeze2",
+ "heldout_command": "python scripts/run_monitored.py --monitor-out results/heldout_monitor.json -- python -m ssl_doa run --config configs/heldout.toml --out results/heldout",
+ "heldout_expected": {
+  "groups": 24,
+  "noisy_observations": 1728,
+  "noiseless_observations": 432,
+  "observations": 2160,
+  "prediction_rows": 8640,
+  "primary_observations_per_method": 1152
+ }
+}

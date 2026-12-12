@@ -1,0 +1,6 @@
+verify freeze1: OK (freeze commit 1ca99fb82c10a31a85d4242e2df46219ffa1f9bc)
+verify freeze2: OK (freeze commit 273b0de0de23d5102487a891cd0829e929bfc0a6)
+heldout access: ['freeze1', 'freeze2']
+frozen-dir diff 1ca99fb..HEAD: none
+tags: ['freeze1', 'freeze2'] | freeze1 -> 1ca99fb | freeze2 -> 273b0de
+checked 115 files: 0 discrepancies

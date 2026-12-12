@@ -1,0 +1,16 @@
+........................................................................ [ 46%]
+..............F......................................................... [ 93%]
+..........                                                               [100%]
+================================== FAILURES ===================================
+_________________ test_real_repository_val_and_heldout_locked _________________
+
+    def test_real_repository_val_and_heldout_locked():
+        for split in ("val", "heldout"):
+>           with pytest.raises(FZ.SplitAuthorizationError):
+E           Failed: DID NOT RAISE <class 'ssl_doa.freeze.SplitAuthorizationError'>
+
+tests\test_m2b.py:310: Failed
+=========================== short test summary info ===========================
+FAILED tests/test_m2b.py::test_real_repository_val_and_heldout_locked - Faile...
+1 failed, 153 passed in 17.18s
+pytest exit 1

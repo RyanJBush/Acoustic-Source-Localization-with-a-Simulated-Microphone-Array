@@ -1,0 +1,31 @@
+PASS  observations  2160
+PASS  noisy / noiseless observations  1728 / 432
+PASS  prediction rows  8640
+PASS  unique (obs_id, method)  
+PASS  identical observation identities across methods  
+PASS  split label  
+PASS  true azimuth equals manifest geometry  
+PASS  circular error recomputed from estimate and truth  max dev 0.00e+00 deg
+PASS  penalised error (180 deg if invalid, else circular error)  
+PASS  primary observations per method  1152
+PASS  srp_vs_cc: MAEs, reductions, bootstrap CIs and SD equal frozen summary  max dev 0.0e+00
+PASS  gcc_vs_cc: MAEs, reductions, bootstrap CIs and SD equal frozen summary  max dev 0.0e+00
+PASS  srp_vs_gcc: MAEs, reductions, bootstrap CIs and SD equal frozen summary  max dev 0.0e+00
+PASS  cc: primary descriptive metrics equal frozen summary  max dev 0.0e+00
+PASS  gcc: primary descriptive metrics equal frozen summary  max dev 0.0e+00
+PASS  srp: primary descriptive metrics equal frozen summary  max dev 0.0e+00
+PASS  oracle: primary descriptive metrics equal frozen summary  max dev 0.0e+00
+PASS  all condition-table metrics equal frozen summary  60 cells, max dev 0.0e+00
+PASS  clean free-field MAE equals frozen summary  
+PASS  room calibration: every condition accepted (<= 5 %)  {'accepted': 48}
+PASS  acoustic descriptors complete  
+PASS  reflection order <= 72  
+PASS  realized in-band SNR within 0.05 dB of target  max dev 1.4e-14 dB
+PASS  held-out resources: start >= 2 GiB, min >= 1 GiB, peak tree RSS <= 1024 MiB, exit 0, not killed  
+
+checks 24  pass 24  fail 0
+
+Primary contrast SRP-PHAT vs CC: {"mae_baseline": 4.118870080969323, "mae_candidate": 4.097849617419486, "abs_reduction_deg": 0.021020463549836332, "rel_reduction": 0.005103453893085641, "ci95_abs_reduction_deg": [-0.26691516921419683, 0.29063824367759483]}
+Criteria: {"1_relative_reduction_ge_15pct": false, "2_absolute_reduction_ge_1deg": false, "3_ci95_lower_gt_0": false, "4_clean_freefield_degradation_le_1deg": true}
+Experimental success (all four): False
+Computational acceptance: True

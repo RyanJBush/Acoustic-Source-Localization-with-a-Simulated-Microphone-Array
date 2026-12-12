@@ -1,0 +1,19 @@
+Validation rehearsal checks (results/val)
+groups: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] | split: {'val'} | git_commit: 39d9aba
+rows 4320 | observations 1080 | noisy 864 | noiseless 216
+primary rows per method: {'cc': 576, 'gcc': 576, 'srp': 576, 'oracle': 576}
+room conditions: 24
+calibration acceptance: {'accepted': 24}
+broadband T30 rel err: min -0.0273 max +0.0317 | max order 72 | truncated 0
+descriptors: rooms 24 | valid channels 576 of 576 | undefined rooms 0
+  rt025: in-band T30 vs nominal -0.154..-0.036; in-band DRR -2.14..2.17 dB
+  rt050: in-band T30 vs nominal -0.207..-0.142; in-band DRR -5.88..-2.06 dB
+invalid rows: 0 | SNR max dev dB: 9.769962616701378e-15
+endpoint MAE (deg, descriptive, recomputed by verifier): {'cc': 4.2982, 'gcc': 4.1336, 'oracle': 0.0044, 'srp': 3.6197}
+  srp vs cc: MAE_base 4.2982 MAE_cand 3.6197 delta 0.6786 R 0.1579 CI_delta [0.287, 1.047] CI_R [0.0721, 0.2297] sd_D 0.7025
+  gcc vs cc: MAE_base 4.2982 MAE_cand 4.1336 delta 0.1646 R 0.0383 CI_delta [-0.1201, 0.4791] CI_R [-0.0301, 0.1063] sd_D 0.5470
+  srp vs gcc: MAE_base 4.1336 MAE_cand 3.6197 delta 0.5139 R 0.1243 CI_delta [0.3267, 0.7083] CI_R [0.0832, 0.1641] sd_D 0.3523
+MT sensitivity (descriptive): {'srp_vs_cc': 0.0118, 'gcc_vs_cc': 0.0098, 'srp_vs_gcc': 0.0008}
+clean free-field MAE: {'cc': 0.017, 'gcc': 0.0189, 'srp': 0.0071, 'oracle': 0.0044}
+criteria on val (descriptive only; not a success claim): {'rel_reduction_ge_15pct': True, 'abs_reduction_ge_1deg': False, 'ci_lower_gt_0': True, 'clean_freefield_degradation_le_1deg': True}
+resources: start 5.06 GiB | min available 3.35 GiB | peak tree RSS 318 MiB | in-process watchdog peak 313 MiB | killed None

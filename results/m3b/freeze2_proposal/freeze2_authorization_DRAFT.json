@@ -1,0 +1,22 @@
+{
+ "stage": "freeze2",
+ "freeze_commit": "273b0de0de23d5102487a891cd0829e929bfc0a6",
+ "manifest_path": "freeze/freeze2_manifest.json",
+ "manifest_sha256": "569553073b5af0a117c6ff553de0b17f800f2bbae3e544227c25c0b64d62b3ba",
+ "manifest_sha256_raw": "569553073b5af0a117c6ff553de0b17f800f2bbae3e544227c25c0b64d62b3ba",
+ "freeze1_manifest_sha256": "1fbadc434ba745ccde8530c8d7116e77ea36b44eaf830fad8f4991f167545cb9",
+ "freeze1_commit": "1ca99fb82c10a31a85d4242e2df46219ffa1f9bc",
+ "approved_by": "PENDING independent reviewer approval",
+ "approval_reference": "PENDING",
+ "approved_on": "PENDING",
+ "tag": "freeze2",
+ "heldout_command": "python scripts/run_monitored.py --monitor-out results/heldout_monitor.json -- python -m ssl_doa run --config configs/heldout.toml --out results/heldout",
+ "heldout_expected": {
+  "groups": 24,
+  "noisy_observations": 1728,
+  "noiseless_observations": 432,
+  "observations": 2160,
+  "prediction_rows": 8640,
+  "primary_observations_per_method": 1152
+ }
+}

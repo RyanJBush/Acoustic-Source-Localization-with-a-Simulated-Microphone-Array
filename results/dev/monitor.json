@@ -1,0 +1,22 @@
+{
+ "cmd": [
+  ".venv/Scripts/python.exe",
+  "-m",
+  "ssl_doa",
+  "run",
+  "--config",
+  "configs/dev.toml",
+  "--out",
+  "results/dev"
+ ],
+ "returncode": 0,
+ "wall_s": 29.55649800001993,
+ "available_gib_start": 2.1324195861816406,
+ "min_available_gib": 1.8072357177734375,
+ "peak_tree_rss_mib": 327.15234375,
+ "killed": null,
+ "limits": {
+  "ram_floor_gib": 1.0,
+  "rss_limit_gib": 1.0
+ }
+}

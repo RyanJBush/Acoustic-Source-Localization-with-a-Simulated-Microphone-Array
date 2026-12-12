@@ -1,0 +1,1276 @@
+{
+ "n_checks": 166,
+ "n_pass": 166,
+ "n_discrepancies": 0,
+ "tolerances": {
+  "recomputed_exact_rel": 1e-09,
+  "csv_5_decimals_abs": 6e-06,
+  "bootstrap_same_seed_rel": 1e-12,
+  "bootstrap_other_rng_abs_deg": 0.05
+ },
+ "endpoint_mae_deg": {
+  "cc": 4.46151063369615,
+  "gcc": 4.6853630202019385,
+  "oracle": 0.004583556947715432,
+  "srp": 4.152322417664962
+ },
+ "descriptive_primary": {
+  "cc": {
+   "n": 384,
+   "mae_deg": 4.461510633696149,
+   "median_deg": 3.0608501313759717,
+   "p90_deg": 10.264319283136532,
+   "p95_deg": 13.686196924111448,
+   "pct_within_5": 69.27083333333333,
+   "pct_within_10": 89.0625,
+   "pct_over_30": 0.0,
+   "invalid_rate_pct": 0.0
+  },
+  "gcc": {
+   "n": 384,
+   "mae_deg": 4.6853630202019385,
+   "median_deg": 2.7613015479858944,
+   "p90_deg": 11.900972505491593,
+   "p95_deg": 15.94206977101014,
+   "pct_within_5": 69.53125,
+   "pct_within_10": 86.71875,
+   "pct_over_30": 0.5208333333333334,
+   "invalid_rate_pct": 0.0
+  },
+  "oracle": {
+   "n": 384,
+   "mae_deg": 0.004583556947715432,
+   "median_deg": 0.004425648122776238,
+   "p90_deg": 0.00872144491179938,
+   "p95_deg": 0.009152255546723609,
+   "pct_within_5": 100.0,
+   "pct_within_10": 100.0,
+   "pct_over_30": 0.0,
+   "invalid_rate_pct": 0.0
+  },
+  "srp": {
+   "n": 384,
+   "mae_deg": 4.152322417664962,
+   "median_deg": 2.5519326719651048,
+   "p90_deg": 10.148235835697552,
+   "p95_deg": 13.353168466222602,
+   "pct_within_5": 71.61458333333333,
+   "pct_within_10": 89.58333333333333,
+   "pct_over_30": 0.0,
+   "invalid_rate_pct": 0.0
+  }
+ },
+ "contrasts": {
+  "srp_vs_cc": {
+   "candidate": "srp",
+   "baseline": "cc",
+   "mae_baseline": 4.46151063369615,
+   "mae_candidate": 4.152322417664962,
+   "diff_by_group": [
+    0.6385666828862488,
+    -0.2236211903479055,
+    -0.3743630080163798,
+    0.8660666742746157,
+    -0.061129392716493314,
+    0.9161762061349172,
+    0.2260890990758906,
+    0.485720656958609
+   ],
+   "mean_diff_deg": 0.30918821603118785,
+   "sd_diff_deg": 0.4947395633092002,
+   "rel_reduction": 0.06930123929236065,
+   "boot_ci95_diff_deg": [
+    -0.00493565035335497,
+    0.6275296049228021
+   ],
+   "boot_ci95_rel_reduction": [
+    -0.0013128968623501436,
+    0.13295965832162074
+   ],
+   "mt_boot_ci95_diff_deg": [
+    -0.017551157509956346,
+    0.6235751084481264
+   ],
+   "mt_sensitivity_descriptive": {
+    "mt_ci": [
+     -0.017551157509956346,
+     0.6235751084481264
+    ],
+    "pcg64_ci": [
+     -0.004935650353355359,
+     0.6275296049228012
+    ],
+    "max_abs_endpoint_diff_deg": 0.012615507156600987
+   }
+  },
+  "gcc_vs_cc": {
+   "candidate": "gcc",
+   "baseline": "cc",
+   "mae_baseline": 4.46151063369615,
+   "mae_candidate": 4.6853630202019385,
+   "diff_by_group": [
+    -0.2409316351563695,
+    -0.5213607824913353,
+    0.13595502740545884,
+    0.555095663898082,
+    -1.2646251960397654,
+    0.6622799071197178,
+    0.07180535861057447,
+    -1.189037435392672
+   ],
+   "mean_diff_deg": -0.22385238650578865,
+   "sd_diff_deg": 0.728252168891201,
+   "rel_reduction": -0.0501741237183464,
+   "boot_ci95_diff_deg": [
+    -0.7123758159520497,
+    0.23076225906585277
+   ],
+   "boot_ci95_rel_reduction": [
+    -0.15431847532123966,
+    0.05248660947698042
+   ],
+   "mt_boot_ci95_diff_deg": [
+    -0.7099127588516075,
+    0.2336371852106105
+   ],
+   "mt_sensitivity_descriptive": {
+    "mt_ci": [
+     -0.7099127588516075,
+     0.2336371852106105
+    ],
+    "pcg64_ci": [
+     -0.7123758159520494,
+     0.23076225906585196
+    ],
+    "max_abs_endpoint_diff_deg": 0.0028749261447585384
+   }
+  },
+  "srp_vs_gcc": {
+   "candidate": "srp",
+   "baseline": "gcc",
+   "mae_baseline": 4.6853630202019385,
+   "mae_candidate": 4.152322417664962,
+   "diff_by_group": [
+    0.8794983180426184,
+    0.2977395921434298,
+    -0.5103180354218386,
+    0.31097101037653374,
+    1.203495803323272,
+    0.2538962990151994,
+    0.15428374046531612,
+    1.674758092351281
+   ],
+   "mean_diff_deg": 0.5330406025369765,
+   "sd_diff_deg": 0.685327760048899,
+   "rel_reduction": 0.11376719375609934,
+   "boot_ci95_diff_deg": [
+    0.09331338130244621,
+    0.9904605583643573
+   ],
+   "boot_ci95_rel_reduction": [
+    0.024404462555314588,
+    0.17651295239939283
+   ],
+   "mt_boot_ci95_diff_deg": [
+    0.09508789225887491,
+    0.9891000735741953
+   ],
+   "mt_sensitivity_descriptive": {
+    "mt_ci": [
+     0.09508789225887491,
+     0.9891000735741953
+    ],
+    "pcg64_ci": [
+     0.09331338130244554,
+     0.9904605583643569
+    ],
+    "max_abs_endpoint_diff_deg": 0.0017745109564293732
+   }
+  }
+ },
+ "clean_freefield_mae": {
+  "cc": 0.011317323112686259,
+  "gcc": 0.016130248832523602,
+  "oracle": 0.004583556947715432,
+  "srp": 0.009392377550993203
+ },
+ "split": "dev",
+ "criteria_on_dev_descriptive_only": {
+  "rel_reduction_ge_15pct": false,
+  "abs_reduction_ge_1deg": false,
+  "ci_lower_gt_0": false,
+  "clean_freefield_degradation_le_1deg": true
+ },
+ "calibration": [
+  {
+   "group": 0,
+   "condition": "rt025",
+   "e": 0.5333270829068764,
+   "order": 21,
+   "median_t30_s": 0.2490096861186853,
+   "rel_err": -0.003961255525258833,
+   "n_truncated": 0,
+   "within_5pct": true,
+   "within_20pct": true,
+   "converged": true,
+   "order_le_72": true
+  },
+  {
+   "group": 0,
+   "condition": "rt050",
+   "e": 0.34014833499570607,
+   "order": 57,
+   "median_t30_s": 0.4926313877035378,
+   "rel_err": -0.01473722459292437,
+   "n_truncated": 0,
+   "within_5pct": true,
+   "within_20pct": true,
+   "converged": true,
+   "order_le_72": true
+  },
+  {
+   "group": 1,
+   "condition": "rt025",
+   "e": 0.5548096569790761,
+   "order": 21,
+   "median_t30_s": 0.24811877304820146,
+   "rel_err": -0.00752490780719417,
+   "n_truncated": 0,
+   "within_5pct": true,
+   "within_20pct": true,
+   "converged": true,
+   "order_le_72": true
+  },
+  {
+   "group": 1,
+   "condition": "rt050",
+   "e": 0.35745914155365444,
+   "order": 57,
+   "median_t30_s": 0.48711475955102795,
+   "rel_err": -0.025770480897944092,
+   "n_truncated": 0,
+   "within_5pct": true,
+   "within_20pct": true,
+   "converged": true,
+   "order_le_72": true
+  },
+  {
+   "group": 2,
+   "condition": "rt025",
+   "e": 0.5580131809501025,
+   "order": 27,
+   "median_t30_s": 0.2476709316861826,
+   "rel_err": -0.009316273255269625,
+   "n_truncated": 0,
+   "within_5pct": true,
+   "within_20pct": true,
+   "converged": true,
+   "order_le_72": true
+  },
+  {
+   "group": 2,
+   "condition": "rt050",
+   "e": 0.3562566527703135,
+   "order": 72,
+   "median_t30_s": 0.4879803995005719,
+   "rel_err": -0.024039200998856147,
+   "n_truncated": 0,
+   "within_5pct": true,
+   "within_20pct": true,
+   "converged": true,
+   "order_le_72": true
+  },
+  {
+   "group": 3,
+   "condition": "rt025",
+   "e": 0.5289407273062576,
+   "order": 21,
+   "median_t30_s": 0.25044157690002367,
+   "rel_err": 0.0017663076000946631,
+   "n_truncated": 0,
+   "within_5pct": true,
+   "within_20pct": true,
+   "converged": true,
+   "order_le_72": true
+  },
+  {
+   "group": 3,
+   "condition": "rt050",
+   "e": 0.34119509963383743,
+   "order": 57,
+   "median_t30_s": 0.48978945369122984,
+   "rel_err": -0.020421092617540326,
+   "n_truncated": 0,
+   "within_5pct": true,
+   "within_20pct": true,
+   "converged": true,
+   "order_le_72": true
+  },
+  {
+   "group": 4,
+   "condition": "rt025",
+   "e": 0.5154540320822315,
+   "order": 21,
+   "median_t30_s": 0.25662435599112066,
+   "rel_err": 0.026497423964482625,
+   "n_truncated": 0,
+   "within_5pct": true,
+   "within_20pct": true,
+   "converged": true,
+   "order_le_72": true
+  },
+  {
+   "group": 4,
+   "condition": "rt050",
+   "e": 0.3345052592894213,
+   "order": 57,
+   "median_t30_s": 0.49383243603981175,
+   "rel_err": -0.012335127920376499,
+   "n_truncated": 0,
+   "within_5pct": true,
+   "within_20pct": true,
+   "converged": true,
+   "order_le_72": true
+  },
+  {
+   "group": 5,
+   "condition": "rt025",
+   "e": 0.5512487487644461,
+   "order": 21,
+   "median_t30_s": 0.24717035902134377,
+   "rel_err": -0.011318563914624935,
+   "n_truncated": 0,
+   "within_5pct": true,
+   "within_20pct": true,
+   "converged": true,
+   "order_le_72": true
+  },
+  {
+   "group": 5,
+   "condition": "rt050",
+   "e": 0.35474807849759615,
+   "order": 57,
+   "median_t30_s": 0.4877151589165443,
+   "rel_err": -0.024569682166911355,
+   "n_truncated": 0,
+   "within_5pct": true,
+   "within_20pct": true,
+   "converged": true,
+   "order_le_72": true
+  },
+  {
+   "group": 6,
+   "condition": "rt025",
+   "e": 0.5224462601273705,
+   "order": 27,
+   "median_t30_s": 0.2472870167495677,
+   "rel_err": -0.010851933001729153,
+   "n_truncated": 0,
+   "within_5pct": true,
+   "within_20pct": true,
+   "converged": true,
+   "order_le_72": true
+  },
+  {
+   "group": 6,
+   "condition": "rt050",
+   "e": 0.33255850869921133,
+   "order": 72,
+   "median_t30_s": 0.4864112197025373,
+   "rel_err": -0.027177560594925376,
+   "n_truncated": 0,
+   "within_5pct": true,
+   "within_20pct": true,
+   "converged": true,
+   "order_le_72": true
+  },
+  {
+   "group": 7,
+   "condition": "rt025",
+   "e": 0.4991090828879652,
+   "order": 27,
+   "median_t30_s": 0.24717560103482525,
+   "rel_err": -0.011297595860699006,
+   "n_truncated": 0,
+   "within_5pct": true,
+   "within_20pct": true,
+   "converged": true,
+   "order_le_72": true
+  },
+  {
+   "group": 7,
+   "condition": "rt050",
+   "e": 0.30532624195646396,
+   "order": 72,
+   "median_t30_s": 0.49535273352175035,
+   "rel_err": -0.00929453295649929,
+   "n_truncated": 0,
+   "within_5pct": true,
+   "within_20pct": true,
+   "converged": true,
+   "order_le_72": true
+  }
+ ],
+ "bench_raw_recomputed": {
+  "cc": {
+   "n": 1920,
+   "median_ms": 0.81705,
+   "p95_ms": 1.08648,
+   "max_ms": 7.935,
+   "min_ms": 0.7398
+  },
+  "gcc": {
+   "n": 1920,
+   "median_ms": 0.8369,
+   "p95_ms": 1.0844949999999998,
+   "max_ms": 8.1012,
+   "min_ms": 0.7671
+  },
+  "srp": {
+   "n": 1920,
+   "median_ms": 1.5636,
+   "p95_ms": 1.9218099999999998,
+   "max_ms": 8.0136,
+   "min_ms": 1.4684
+  }
+ },
+ "between_group_sd_endpoint": {
+  "cc": 1.3852753836589204,
+  "gcc": 1.7078463228667824,
+  "oracle": 0.0005546879465725635,
+  "srp": 1.1760632493298007
+ },
+ "discrepancies": [],
+ "checks": [
+  {
+   "check": "rows == 2880",
+   "pass": true,
+   "detail": "2880"
+  },
+  {
+   "check": "unique observations == 720",
+   "pass": true,
+   "detail": "720"
+  },
+  {
+   "check": "noisy observations == 576",
+   "pass": true,
+   "detail": "576"
+  },
+  {
+   "check": "noiseless observations == 144",
+   "pass": true,
+   "detail": "144"
+  },
+  {
+   "check": "methods == {cc,gcc,oracle,srp}",
+   "pass": true,
+   "detail": "['cc', 'gcc', 'oracle', 'srp']"
+  },
+  {
+   "check": "scenario x method rows unique",
+   "pass": true,
+   "detail": "max dup 1"
+  },
+  {
+   "check": "identical observation IDs across methods",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "all rows split == dev",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "groups == config groups (8)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "primary rows cc == 384",
+   "pass": true,
+   "detail": "384"
+  },
+  {
+   "check": "primary rows gcc == 384",
+   "pass": true,
+   "detail": "384"
+  },
+  {
+   "check": "primary rows srp == 384",
+   "pass": true,
+   "detail": "384"
+  },
+  {
+   "check": "primary design balanced: 8 groups x 8 cells x 6 directions",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "scenario columns identical across methods per observation",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "true azimuth recomputed from manifest mic/source positions",
+   "pass": true,
+   "detail": "max |diff| 5.116e-13 deg"
+  },
+  {
+   "check": "true azimuth == manifest azimuth_array_deg",
+   "pass": true,
+   "detail": "max |diff| 0.000e+00 deg"
+  },
+  {
+   "check": "exact TDOA (spherical, tau_ij = t_i - t_j) recomputed",
+   "pass": true,
+   "detail": "max |diff| 4.998e-06 samples"
+  },
+  {
+   "check": "circular error recomputed (valid rows)",
+   "pass": true,
+   "detail": "max |diff| 0.000e+00 deg"
+  },
+  {
+   "check": "penalty: valid -> error, invalid -> 180 deg",
+   "pass": true,
+   "detail": "0 invalid rows, 0 violations"
+  },
+  {
+   "check": "invalid rows match summary.json list",
+   "pass": true,
+   "detail": "0 vs 0"
+  },
+  {
+   "check": "group endpoints (equal weight over 8 cells) == summary.json",
+   "pass": true,
+   "detail": "max |diff| 8.882e-16 deg"
+  },
+  {
+   "check": "equal weighting reduces to pooled mean for balanced design (cc)",
+   "pass": true,
+   "detail": "4.461510633696"
+  },
+  {
+   "check": "equal weighting reduces to pooled mean for balanced design (gcc)",
+   "pass": true,
+   "detail": "4.685363020202"
+  },
+  {
+   "check": "equal weighting reduces to pooled mean for balanced design (oracle)",
+   "pass": true,
+   "detail": "0.004583556948"
+  },
+  {
+   "check": "equal weighting reduces to pooled mean for balanced design (srp)",
+   "pass": true,
+   "detail": "4.152322417665"
+  },
+  {
+   "check": "descriptive metrics cc (mean, median, p90, p95, within-5/10, >30, invalid) == summary.json",
+   "pass": true,
+   "detail": "{}"
+  },
+  {
+   "check": "descriptive metrics gcc (mean, median, p90, p95, within-5/10, >30, invalid) == summary.json",
+   "pass": true,
+   "detail": "{}"
+  },
+  {
+   "check": "descriptive metrics oracle (mean, median, p90, p95, within-5/10, >30, invalid) == summary.json",
+   "pass": true,
+   "detail": "{}"
+  },
+  {
+   "check": "descriptive metrics srp (mean, median, p90, p95, within-5/10, >30, invalid) == summary.json",
+   "pass": true,
+   "detail": "{}"
+  },
+  {
+   "check": "srp vs cc: mae_baseline",
+   "pass": true,
+   "detail": "4.46151063369615 vs 4.46151063369615"
+  },
+  {
+   "check": "srp vs cc: mae_candidate",
+   "pass": true,
+   "detail": "4.152322417664962 vs 4.152322417664962"
+  },
+  {
+   "check": "srp vs cc: mean_diff_deg",
+   "pass": true,
+   "detail": "0.30918821603118785 vs 0.3091882160311874"
+  },
+  {
+   "check": "srp vs cc: sd_diff_deg",
+   "pass": true,
+   "detail": "0.4947395633092002 vs 0.4947395633091999"
+  },
+  {
+   "check": "srp vs cc: rel_reduction",
+   "pass": true,
+   "detail": "0.06930123929236065 vs 0.06930123929236065"
+  },
+  {
+   "check": "srp vs cc: all 8 paired group differences",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "srp vs cc: boot_ci95_diff_deg (same algorithm, same seed)",
+   "pass": true,
+   "detail": "[-0.00493565035335497, 0.6275296049228021] vs [-0.004935650353355359, 0.6275296049228012]"
+  },
+  {
+   "check": "srp vs cc: boot_ci95_rel_reduction (same algorithm, same seed)",
+   "pass": true,
+   "detail": "[-0.0013128968623501436, 0.13295965832162074] vs [-0.0013128968623503656, 0.13295965832162052]"
+  },
+  {
+   "check": "gcc vs cc: mae_baseline",
+   "pass": true,
+   "detail": "4.46151063369615 vs 4.46151063369615"
+  },
+  {
+   "check": "gcc vs cc: mae_candidate",
+   "pass": true,
+   "detail": "4.6853630202019385 vs 4.6853630202019385"
+  },
+  {
+   "check": "gcc vs cc: mean_diff_deg",
+   "pass": true,
+   "detail": "-0.22385238650578865 vs -0.22385238650578865"
+  },
+  {
+   "check": "gcc vs cc: sd_diff_deg",
+   "pass": true,
+   "detail": "0.728252168891201 vs 0.7282521688912005"
+  },
+  {
+   "check": "gcc vs cc: rel_reduction",
+   "pass": true,
+   "detail": "-0.0501741237183464 vs -0.0501741237183464"
+  },
+  {
+   "check": "gcc vs cc: all 8 paired group differences",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "gcc vs cc: boot_ci95_diff_deg (same algorithm, same seed)",
+   "pass": true,
+   "detail": "[-0.7123758159520497, 0.23076225906585277] vs [-0.7123758159520494, 0.23076225906585196]"
+  },
+  {
+   "check": "gcc vs cc: boot_ci95_rel_reduction (same algorithm, same seed)",
+   "pass": true,
+   "detail": "[-0.15431847532123966, 0.05248660947698042] vs [-0.15431847532123966, 0.05248660947698042]"
+  },
+  {
+   "check": "srp vs gcc: mae_baseline",
+   "pass": true,
+   "detail": "4.6853630202019385 vs 4.6853630202019385"
+  },
+  {
+   "check": "srp vs gcc: mae_candidate",
+   "pass": true,
+   "detail": "4.152322417664962 vs 4.152322417664962"
+  },
+  {
+   "check": "srp vs gcc: mean_diff_deg",
+   "pass": true,
+   "detail": "0.5330406025369765 vs 0.533040602536976"
+  },
+  {
+   "check": "srp vs gcc: sd_diff_deg",
+   "pass": true,
+   "detail": "0.685327760048899 vs 0.6853277600488988"
+  },
+  {
+   "check": "srp vs gcc: rel_reduction",
+   "pass": true,
+   "detail": "0.11376719375609934 vs 0.11376719375609934"
+  },
+  {
+   "check": "srp vs gcc: all 8 paired group differences",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "srp vs gcc: boot_ci95_diff_deg (same algorithm, same seed)",
+   "pass": true,
+   "detail": "[0.09331338130244621, 0.9904605583643573] vs [0.09331338130244554, 0.9904605583643569]"
+  },
+  {
+   "check": "srp vs gcc: boot_ci95_rel_reduction (same algorithm, same seed)",
+   "pass": true,
+   "detail": "[0.024404462555314588, 0.17651295239939283] vs [0.024404462555314477, 0.1765129523993925]"
+  },
+  {
+   "check": "clean free-field MAE == summary.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "engineering: clean free-field MAE cc <= 0.5 deg",
+   "pass": true,
+   "detail": "0.0113"
+  },
+  {
+   "check": "engineering: clean free-field MAE gcc <= 0.5 deg",
+   "pass": true,
+   "detail": "0.0161"
+  },
+  {
+   "check": "engineering: clean free-field MAE srp <= 0.5 deg",
+   "pass": true,
+   "detail": "0.0094"
+  },
+  {
+   "check": "SNR: realized in-band == target (max |dev| < 1e-6 dB)",
+   "pass": true,
+   "detail": "max 7.994e-15 dB"
+  },
+  {
+   "check": "SNR: max |dev| == summary.json",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "SNR target labels consistent",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g0 rt025: median recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g0 rt025: truncation flags recomputed",
+   "pass": true,
+   "detail": "0/0"
+  },
+  {
+   "check": "calibration g0 rt025: |median/target-1| <= 20% (outer acceptance limit)",
+   "pass": true,
+   "detail": "-0.0040"
+  },
+  {
+   "check": "calibration g0 rt025: acceptance status consistent (accepted)",
+   "pass": true,
+   "detail": "None"
+  },
+  {
+   "check": "calibration g0 rt025: all 24 channels valid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g0 rt050: median recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g0 rt050: truncation flags recomputed",
+   "pass": true,
+   "detail": "0/0"
+  },
+  {
+   "check": "calibration g0 rt050: |median/target-1| <= 20% (outer acceptance limit)",
+   "pass": true,
+   "detail": "-0.0147"
+  },
+  {
+   "check": "calibration g0 rt050: acceptance status consistent (accepted)",
+   "pass": true,
+   "detail": "None"
+  },
+  {
+   "check": "calibration g0 rt050: all 24 channels valid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g1 rt025: median recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g1 rt025: truncation flags recomputed",
+   "pass": true,
+   "detail": "0/0"
+  },
+  {
+   "check": "calibration g1 rt025: |median/target-1| <= 20% (outer acceptance limit)",
+   "pass": true,
+   "detail": "-0.0075"
+  },
+  {
+   "check": "calibration g1 rt025: acceptance status consistent (accepted)",
+   "pass": true,
+   "detail": "None"
+  },
+  {
+   "check": "calibration g1 rt025: all 24 channels valid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g1 rt050: median recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g1 rt050: truncation flags recomputed",
+   "pass": true,
+   "detail": "0/0"
+  },
+  {
+   "check": "calibration g1 rt050: |median/target-1| <= 20% (outer acceptance limit)",
+   "pass": true,
+   "detail": "-0.0258"
+  },
+  {
+   "check": "calibration g1 rt050: acceptance status consistent (accepted)",
+   "pass": true,
+   "detail": "None"
+  },
+  {
+   "check": "calibration g1 rt050: all 24 channels valid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g2 rt025: median recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g2 rt025: truncation flags recomputed",
+   "pass": true,
+   "detail": "0/0"
+  },
+  {
+   "check": "calibration g2 rt025: |median/target-1| <= 20% (outer acceptance limit)",
+   "pass": true,
+   "detail": "-0.0093"
+  },
+  {
+   "check": "calibration g2 rt025: acceptance status consistent (accepted)",
+   "pass": true,
+   "detail": "None"
+  },
+  {
+   "check": "calibration g2 rt025: all 24 channels valid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g2 rt050: median recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g2 rt050: truncation flags recomputed",
+   "pass": true,
+   "detail": "0/0"
+  },
+  {
+   "check": "calibration g2 rt050: |median/target-1| <= 20% (outer acceptance limit)",
+   "pass": true,
+   "detail": "-0.0240"
+  },
+  {
+   "check": "calibration g2 rt050: acceptance status consistent (accepted)",
+   "pass": true,
+   "detail": "None"
+  },
+  {
+   "check": "calibration g2 rt050: all 24 channels valid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g3 rt025: median recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g3 rt025: truncation flags recomputed",
+   "pass": true,
+   "detail": "0/0"
+  },
+  {
+   "check": "calibration g3 rt025: |median/target-1| <= 20% (outer acceptance limit)",
+   "pass": true,
+   "detail": "+0.0018"
+  },
+  {
+   "check": "calibration g3 rt025: acceptance status consistent (accepted)",
+   "pass": true,
+   "detail": "None"
+  },
+  {
+   "check": "calibration g3 rt025: all 24 channels valid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g3 rt050: median recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g3 rt050: truncation flags recomputed",
+   "pass": true,
+   "detail": "0/0"
+  },
+  {
+   "check": "calibration g3 rt050: |median/target-1| <= 20% (outer acceptance limit)",
+   "pass": true,
+   "detail": "-0.0204"
+  },
+  {
+   "check": "calibration g3 rt050: acceptance status consistent (accepted)",
+   "pass": true,
+   "detail": "None"
+  },
+  {
+   "check": "calibration g3 rt050: all 24 channels valid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g4 rt025: median recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g4 rt025: truncation flags recomputed",
+   "pass": true,
+   "detail": "0/0"
+  },
+  {
+   "check": "calibration g4 rt025: |median/target-1| <= 20% (outer acceptance limit)",
+   "pass": true,
+   "detail": "+0.0265"
+  },
+  {
+   "check": "calibration g4 rt025: acceptance status consistent (accepted)",
+   "pass": true,
+   "detail": "None"
+  },
+  {
+   "check": "calibration g4 rt025: all 24 channels valid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g4 rt050: median recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g4 rt050: truncation flags recomputed",
+   "pass": true,
+   "detail": "0/0"
+  },
+  {
+   "check": "calibration g4 rt050: |median/target-1| <= 20% (outer acceptance limit)",
+   "pass": true,
+   "detail": "-0.0123"
+  },
+  {
+   "check": "calibration g4 rt050: acceptance status consistent (accepted)",
+   "pass": true,
+   "detail": "None"
+  },
+  {
+   "check": "calibration g4 rt050: all 24 channels valid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g5 rt025: median recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g5 rt025: truncation flags recomputed",
+   "pass": true,
+   "detail": "0/0"
+  },
+  {
+   "check": "calibration g5 rt025: |median/target-1| <= 20% (outer acceptance limit)",
+   "pass": true,
+   "detail": "-0.0113"
+  },
+  {
+   "check": "calibration g5 rt025: acceptance status consistent (accepted)",
+   "pass": true,
+   "detail": "None"
+  },
+  {
+   "check": "calibration g5 rt025: all 24 channels valid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g5 rt050: median recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g5 rt050: truncation flags recomputed",
+   "pass": true,
+   "detail": "0/0"
+  },
+  {
+   "check": "calibration g5 rt050: |median/target-1| <= 20% (outer acceptance limit)",
+   "pass": true,
+   "detail": "-0.0246"
+  },
+  {
+   "check": "calibration g5 rt050: acceptance status consistent (accepted)",
+   "pass": true,
+   "detail": "None"
+  },
+  {
+   "check": "calibration g5 rt050: all 24 channels valid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g6 rt025: median recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g6 rt025: truncation flags recomputed",
+   "pass": true,
+   "detail": "0/0"
+  },
+  {
+   "check": "calibration g6 rt025: |median/target-1| <= 20% (outer acceptance limit)",
+   "pass": true,
+   "detail": "-0.0109"
+  },
+  {
+   "check": "calibration g6 rt025: acceptance status consistent (accepted)",
+   "pass": true,
+   "detail": "None"
+  },
+  {
+   "check": "calibration g6 rt025: all 24 channels valid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g6 rt050: median recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g6 rt050: truncation flags recomputed",
+   "pass": true,
+   "detail": "0/0"
+  },
+  {
+   "check": "calibration g6 rt050: |median/target-1| <= 20% (outer acceptance limit)",
+   "pass": true,
+   "detail": "-0.0272"
+  },
+  {
+   "check": "calibration g6 rt050: acceptance status consistent (accepted)",
+   "pass": true,
+   "detail": "None"
+  },
+  {
+   "check": "calibration g6 rt050: all 24 channels valid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g7 rt025: median recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g7 rt025: truncation flags recomputed",
+   "pass": true,
+   "detail": "0/0"
+  },
+  {
+   "check": "calibration g7 rt025: |median/target-1| <= 20% (outer acceptance limit)",
+   "pass": true,
+   "detail": "-0.0113"
+  },
+  {
+   "check": "calibration g7 rt025: acceptance status consistent (accepted)",
+   "pass": true,
+   "detail": "None"
+  },
+  {
+   "check": "calibration g7 rt025: all 24 channels valid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g7 rt050: median recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration g7 rt050: truncation flags recomputed",
+   "pass": true,
+   "detail": "0/0"
+  },
+  {
+   "check": "calibration g7 rt050: |median/target-1| <= 20% (outer acceptance limit)",
+   "pass": true,
+   "detail": "-0.0093"
+  },
+  {
+   "check": "calibration g7 rt050: acceptance status consistent (accepted)",
+   "pass": true,
+   "detail": "None"
+  },
+  {
+   "check": "calibration g7 rt050: all 24 channels valid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bench cc: RTF median == median_ms / 500 ms",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bench cc: RTF p95 == p95_ms / 500 ms",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bench cc: n == observations x reps",
+   "pass": true,
+   "detail": "1920"
+  },
+  {
+   "check": "bench cc: min <= median <= p95 <= max",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bench gcc: RTF median == median_ms / 500 ms",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bench gcc: RTF p95 == p95_ms / 500 ms",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bench gcc: n == observations x reps",
+   "pass": true,
+   "detail": "1920"
+  },
+  {
+   "check": "bench gcc: min <= median <= p95 <= max",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bench srp: RTF median == median_ms / 500 ms",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bench srp: RTF p95 == p95_ms / 500 ms",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bench srp: n == observations x reps",
+   "pass": true,
+   "detail": "1920"
+  },
+  {
+   "check": "bench srp: min <= median <= p95 <= max",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bench_m2a: protocol settings (96 observations, 20 warm-up, 20 reps)",
+   "pass": true,
+   "detail": "96/20/20"
+  },
+  {
+   "check": "bench_m2a: (method, rep, observation) combinations unique",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bench_m2a: complete, 5760 records = 3 x 1920",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bench_m2a: method order rotated by (rep + observation) % 3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bench_m2a cc: aggregates recomputed from raw per-call records",
+   "pass": true,
+   "detail": "{'n': (1920, 1920), 'median_ms': (0.81705, 0.81705), 'p95_ms': (1.08648, 1.08648), 'max_ms': (7.935, 7.935), 'min_ms': (0.7398, 0.7398)}"
+  },
+  {
+   "check": "bench_m2a cc: RTF p95 recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "computational acceptance cc: p95 <= 25 ms",
+   "pass": true,
+   "detail": "1.086 ms"
+  },
+  {
+   "check": "bench_m2a gcc: aggregates recomputed from raw per-call records",
+   "pass": true,
+   "detail": "{'n': (1920, 1920), 'median_ms': (0.8369, 0.8369), 'p95_ms': (1.0844949999999998, 1.0844949999999998), 'max_ms': (8.1012, 8.1012), 'min_ms': (0.7671, 0.7671)}"
+  },
+  {
+   "check": "bench_m2a gcc: RTF p95 recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "computational acceptance gcc: p95 <= 25 ms",
+   "pass": true,
+   "detail": "1.084 ms"
+  },
+  {
+   "check": "bench_m2a srp: aggregates recomputed from raw per-call records",
+   "pass": true,
+   "detail": "{'n': (1920, 1920), 'median_ms': (1.5636, 1.5636), 'p95_ms': (1.9218099999999998, 1.9218099999999998), 'max_ms': (8.0136, 8.0136), 'min_ms': (1.4684, 1.4684)}"
+  },
+  {
+   "check": "bench_m2a srp: RTF p95 recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "computational acceptance srp: p95 <= 25 ms",
+   "pass": true,
+   "detail": "1.922 ms"
+  },
+  {
+   "check": "bench_m2a resources: start >= 2 GiB, min available >= 1 GiB, peak tree RSS <= 1 GiB, no kill",
+   "pass": true,
+   "detail": "{\"peak_tree_rss_mib\": 201.49609375, \"min_available_gib\": 3.6286849975585938, \"policy\": {\"min_available_start_gib\": 2.0, \"ram_floor_gib\": 1.0, \"rss_limit_gib\": 1.0, \"max_order\": 72}, \"available_gib_sta"
+  }
+ ]
+}

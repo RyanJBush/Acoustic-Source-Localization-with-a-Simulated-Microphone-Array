@@ -1,0 +1,20 @@
+  group 0 rt025: e=0.533 order 21 iters 2 T30 median 0.249s (-0.4%) pass=True
+group 0 done: 96 rows, rss 147 MiB
+{
+ "n_observations": 24,
+ "run_wall_s": 0.4843871000048239,
+ "peak_wset_mib": 180.4453125,
+ "clean_freefield_mae": {
+  "cc": 0.01288963973462387,
+  "gcc": 0.018081614590845636,
+  "srp": 0.009537792650453033,
+  "oracle": 0.00447553333224467
+ },
+ "snr_check": {
+  "n": 12,
+  "max_abs_dev_db": 7.105427357601002e-15,
+  "fullband_minus_inband_db_mean": -5.197524521738057
+ },
+ "n_invalid_rows": 0
+}
+MONITOR {"cmd": [".venv/Scripts/python.exe", "-m", "ssl_doa", "run", "--config", "configs/smoke.toml", "--out", "results/smoke"], "returncode": 0, "wall_s": 1.8572744999837596, "available_gib_start": 2.1685333251953125, "min_available_gib": 2.0112953186035156, "peak_tree_rss_mib": 159.7421875, "killed": null, "limits": {"ram_floor_gib": 1.0, "rss_limit_gib": 1.0}}

@@ -1,0 +1,65 @@
+{
+ "threads_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1"
+ },
+ "n_observations": 96,
+ "reps": 20,
+ "warmup_calls_per_method": 20,
+ "init_ms": 46.8186,
+ "srp_table_init_ms": 43.52130000006582,
+ "srp_table_mib": 37.11181640625,
+ "rss_before_init_mib": 131.07421875,
+ "rss_after_init_mib": 171.25,
+ "rss_end_mib": 172.83203125,
+ "peak_wset_mib": 209.16796875,
+ "available_gib": 3.6945953369140625,
+ "methods": {
+  "cc": {
+   "n": 1920,
+   "median_ms": 0.81705,
+   "p95_ms": 1.08648,
+   "max_ms": 7.935,
+   "min_ms": 0.7398,
+   "rtf_median": 0.0016341,
+   "rtf_p95": 0.00217296
+  },
+  "gcc": {
+   "n": 1920,
+   "median_ms": 0.8369,
+   "p95_ms": 1.0844949999999998,
+   "max_ms": 8.1012,
+   "min_ms": 0.7671,
+   "rtf_median": 0.0016738,
+   "rtf_p95": 0.0021689899999999995
+  },
+  "srp": {
+   "n": 1920,
+   "median_ms": 1.5636,
+   "p95_ms": 1.9218099999999998,
+   "max_ms": 8.0136,
+   "min_ms": 1.4684,
+   "rtf_median": 0.0031272,
+   "rtf_p95": 0.0038436199999999994
+  }
+ },
+ "raw_order": "rep-major, observation-minor; methods rotated by (rep + i) % 3",
+ "config": "configs/dev.toml",
+ "groups": [
+  0,
+  1
+ ],
+ "watchdog": {
+  "peak_tree_rss_mib": 201.49609375,
+  "min_available_gib": 3.6286849975585938,
+  "policy": {
+   "min_available_start_gib": 2.0,
+   "ram_floor_gib": 1.0,
+   "rss_limit_gib": 1.0,
+   "max_order": 72
+  },
+  "available_gib_start": 3.6818771362304688
+ },
+ "watchdog_note": "in-process memory watchdog polled every 0.1 s during observation generation and timing"
+}

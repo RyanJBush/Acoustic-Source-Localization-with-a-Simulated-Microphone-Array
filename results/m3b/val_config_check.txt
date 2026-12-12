@@ -1,0 +1,6 @@
+val manifest keys: ['available_gib_end', 'config', 'git_commit', 'n_observations', 'n_rows', 'peak_wset_mib', 'platform', 'python', 'rss_end_mib', 'run_wall_s', 'srp_init_s', 'srp_table_mib']
+config recorded in run manifest equals configs/val.toml: True
+configs/val.toml equals freeze-commit blob: True
+run commit 39d9aba descends from freeze1 commit: True
+frozen files changed between 1ca99fb and run commit: none
+rows 4320 obs 1080 splits {'val'}

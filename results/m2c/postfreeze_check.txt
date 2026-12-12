@@ -1,0 +1,7 @@
+checked 86 files: 0 discrepancies
+check exit 0
+split dev: ACCESSIBLE ([]) [0.00s]
+split val: ACCESSIBLE (['freeze1']) [0.25s]
+split heldout: LOCKED (freeze2: no authorization record (freeze/freeze2_authorization.json))
+configs/val.toml equals frozen config: yes
+modified config refused: supplied configuration differs from the frozen configs/val.toml

@@ -1,0 +1,24 @@
+# Milestone 1 smoke experiment: 1 dev group x 6 directions x {free, rt025} x {noiseless, 10 dB} = 24 obs
+name = "smoke"
+split = "dev"
+root_seed = 20261210
+groups = [0]
+n_directions = 6
+source_distance_m = [1.5, 2.5]
+acoustic = ["free", "rt025"]
+snr_db = [10.0]
+include_noiseless = true
+max_order_cap = 40      # resource gate while available RAM < 3 GiB
+band_hz = [300.0, 1400.0]
+rt60_calibration = true   # per-room absorption calibrated to measured median T30 within 5% (approved fallback)
+
+[room_order]   # lowest order passing (calibrated) in ref + 8 dev rooms; truncation check still escalates x1.25
+rt025 = 21
+
+[room]
+length_m = [6.0, 8.0]
+width_m = [5.0, 7.0]
+height_m = [2.8, 3.4]
+array_height_m = [1.2, 1.6]
+array_wall_clearance_m = 1.0
+source_wall_clearance_m = 0.5

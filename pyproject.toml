@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ssl-doa"
+version = "0.1.0"
+description = "Single-source horizontal DOA estimation (CC, GCC-PHAT, SRP-PHAT) with a simulated 4-mic array"
+requires-python = "==3.12.*"
+license = { text = "MIT" }
+dependencies = [
+  "numpy==2.3.2", "scipy==1.16.1", "matplotlib==3.10.5",
+  "psutil==7.2.2", "pyroomacoustics==0.10.1",
+]
+
+[project.optional-dependencies]
+test = ["pytest==8.4.1"]
+
+[project.scripts]
+ssl-doa = "ssl_doa.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["room: uses pyroomacoustics (low order, fast)", "slow: excluded from default CI run"]
+addopts = "-m 'not slow'"

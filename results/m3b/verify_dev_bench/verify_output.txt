@@ -1,0 +1,168 @@
+checks 166  pass 166  discrepancies 0
+
+PASS  rows == 2880  2880
+PASS  unique observations == 720  720
+PASS  noisy observations == 576  576
+PASS  noiseless observations == 144  144
+PASS  methods == {cc,gcc,oracle,srp}  ['cc', 'gcc', 'oracle', 'srp']
+PASS  scenario x method rows unique  max dup 1
+PASS  identical observation IDs across methods  
+PASS  all rows split == dev  
+PASS  groups == config groups (8)  
+PASS  primary rows cc == 384  384
+PASS  primary rows gcc == 384  384
+PASS  primary rows srp == 384  384
+PASS  primary design balanced: 8 groups x 8 cells x 6 directions  
+PASS  scenario columns identical across methods per observation  
+PASS  true azimuth recomputed from manifest mic/source positions  max |diff| 5.116e-13 deg
+PASS  true azimuth == manifest azimuth_array_deg  max |diff| 0.000e+00 deg
+PASS  exact TDOA (spherical, tau_ij = t_i - t_j) recomputed  max |diff| 4.998e-06 samples
+PASS  circular error recomputed (valid rows)  max |diff| 0.000e+00 deg
+PASS  penalty: valid -> error, invalid -> 180 deg  0 invalid rows, 0 violations
+PASS  invalid rows match summary.json list  0 vs 0
+PASS  group endpoints (equal weight over 8 cells) == summary.json  max |diff| 8.882e-16 deg
+PASS  equal weighting reduces to pooled mean for balanced design (cc)  4.461510633696
+PASS  equal weighting reduces to pooled mean for balanced design (gcc)  4.685363020202
+PASS  equal weighting reduces to pooled mean for balanced design (oracle)  0.004583556948
+PASS  equal weighting reduces to pooled mean for balanced design (srp)  4.152322417665
+PASS  descriptive metrics cc (mean, median, p90, p95, within-5/10, >30, invalid) == summary.json  {}
+PASS  descriptive metrics gcc (mean, median, p90, p95, within-5/10, >30, invalid) == summary.json  {}
+PASS  descriptive metrics oracle (mean, median, p90, p95, within-5/10, >30, invalid) == summary.json  {}
+PASS  descriptive metrics srp (mean, median, p90, p95, within-5/10, >30, invalid) == summary.json  {}
+PASS  srp vs cc: mae_baseline  4.46151063369615 vs 4.46151063369615
+PASS  srp vs cc: mae_candidate  4.152322417664962 vs 4.152322417664962
+PASS  srp vs cc: mean_diff_deg  0.30918821603118785 vs 0.3091882160311874
+PASS  srp vs cc: sd_diff_deg  0.4947395633092002 vs 0.4947395633091999
+PASS  srp vs cc: rel_reduction  0.06930123929236065 vs 0.06930123929236065
+PASS  srp vs cc: all 8 paired group differences  
+PASS  srp vs cc: boot_ci95_diff_deg (same algorithm, same seed)  [-0.00493565035335497, 0.6275296049228021] vs [-0.004935650353355359, 0.6275296049228012]
+PASS  srp vs cc: boot_ci95_rel_reduction (same algorithm, same seed)  [-0.0013128968623501436, 0.13295965832162074] vs [-0.0013128968623503656, 0.13295965832162052]
+PASS  gcc vs cc: mae_baseline  4.46151063369615 vs 4.46151063369615
+PASS  gcc vs cc: mae_candidate  4.6853630202019385 vs 4.6853630202019385
+PASS  gcc vs cc: mean_diff_deg  -0.22385238650578865 vs -0.22385238650578865
+PASS  gcc vs cc: sd_diff_deg  0.728252168891201 vs 0.7282521688912005
+PASS  gcc vs cc: rel_reduction  -0.0501741237183464 vs -0.0501741237183464
+PASS  gcc vs cc: all 8 paired group differences  
+PASS  gcc vs cc: boot_ci95_diff_deg (same algorithm, same seed)  [-0.7123758159520497, 0.23076225906585277] vs [-0.7123758159520494, 0.23076225906585196]
+PASS  gcc vs cc: boot_ci95_rel_reduction (same algorithm, same seed)  [-0.15431847532123966, 0.05248660947698042] vs [-0.15431847532123966, 0.05248660947698042]
+PASS  srp vs gcc: mae_baseline  4.6853630202019385 vs 4.6853630202019385
+PASS  srp vs gcc: mae_candidate  4.152322417664962 vs 4.152322417664962
+PASS  srp vs gcc: mean_diff_deg  0.5330406025369765 vs 0.533040602536976
+PASS  srp vs gcc: sd_diff_deg  0.685327760048899 vs 0.6853277600488988
+PASS  srp vs gcc: rel_reduction  0.11376719375609934 vs 0.11376719375609934
+PASS  srp vs gcc: all 8 paired group differences  
+PASS  srp vs gcc: boot_ci95_diff_deg (same algorithm, same seed)  [0.09331338130244621, 0.9904605583643573] vs [0.09331338130244554, 0.9904605583643569]
+PASS  srp vs gcc: boot_ci95_rel_reduction (same algorithm, same seed)  [0.024404462555314588, 0.17651295239939283] vs [0.024404462555314477, 0.1765129523993925]
+PASS  clean free-field MAE == summary.json  
+PASS  engineering: clean free-field MAE cc <= 0.5 deg  0.0113
+PASS  engineering: clean free-field MAE gcc <= 0.5 deg  0.0161
+PASS  engineering: clean free-field MAE srp <= 0.5 deg  0.0094
+PASS  SNR: realized in-band == target (max |dev| < 1e-6 dB)  max 7.994e-15 dB
+PASS  SNR: max |dev| == summary.json  
+PASS  SNR target labels consistent  
+PASS  calibration g0 rt025: median recomputed  
+PASS  calibration g0 rt025: truncation flags recomputed  0/0
+PASS  calibration g0 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0040
+PASS  calibration g0 rt025: acceptance status consistent (accepted)  None
+PASS  calibration g0 rt025: all 24 channels valid  
+PASS  calibration g0 rt050: median recomputed  
+PASS  calibration g0 rt050: truncation flags recomputed  0/0
+PASS  calibration g0 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0147
+PASS  calibration g0 rt050: acceptance status consistent (accepted)  None
+PASS  calibration g0 rt050: all 24 channels valid  
+PASS  calibration g1 rt025: median recomputed  
+PASS  calibration g1 rt025: truncation flags recomputed  0/0
+PASS  calibration g1 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0075
+PASS  calibration g1 rt025: acceptance status consistent (accepted)  None
+PASS  calibration g1 rt025: all 24 channels valid  
+PASS  calibration g1 rt050: median recomputed  
+PASS  calibration g1 rt050: truncation flags recomputed  0/0
+PASS  calibration g1 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0258
+PASS  calibration g1 rt050: acceptance status consistent (accepted)  None
+PASS  calibration g1 rt050: all 24 channels valid  
+PASS  calibration g2 rt025: median recomputed  
+PASS  calibration g2 rt025: truncation flags recomputed  0/0
+PASS  calibration g2 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0093
+PASS  calibration g2 rt025: acceptance status consistent (accepted)  None
+PASS  calibration g2 rt025: all 24 channels valid  
+PASS  calibration g2 rt050: median recomputed  
+PASS  calibration g2 rt050: truncation flags recomputed  0/0
+PASS  calibration g2 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0240
+PASS  calibration g2 rt050: acceptance status consistent (accepted)  None
+PASS  calibration g2 rt050: all 24 channels valid  
+PASS  calibration g3 rt025: median recomputed  
+PASS  calibration g3 rt025: truncation flags recomputed  0/0
+PASS  calibration g3 rt025: |median/target-1| <= 20% (outer acceptance limit)  +0.0018
+PASS  calibration g3 rt025: acceptance status consistent (accepted)  None
+PASS  calibration g3 rt025: all 24 channels valid  
+PASS  calibration g3 rt050: median recomputed  
+PASS  calibration g3 rt050: truncation flags recomputed  0/0
+PASS  calibration g3 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0204
+PASS  calibration g3 rt050: acceptance status consistent (accepted)  None
+PASS  calibration g3 rt050: all 24 channels valid  
+PASS  calibration g4 rt025: median recomputed  
+PASS  calibration g4 rt025: truncation flags recomputed  0/0
+PASS  calibration g4 rt025: |median/target-1| <= 20% (outer acceptance limit)  +0.0265
+PASS  calibration g4 rt025: acceptance status consistent (accepted)  None
+PASS  calibration g4 rt025: all 24 channels valid  
+PASS  calibration g4 rt050: median recomputed  
+PASS  calibration g4 rt050: truncation flags recomputed  0/0
+PASS  calibration g4 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0123
+PASS  calibration g4 rt050: acceptance status consistent (accepted)  None
+PASS  calibration g4 rt050: all 24 channels valid  
+PASS  calibration g5 rt025: median recomputed  
+PASS  calibration g5 rt025: truncation flags recomputed  0/0
+PASS  calibration g5 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0113
+PASS  calibration g5 rt025: acceptance status consistent (accepted)  None
+PASS  calibration g5 rt025: all 24 channels valid  
+PASS  calibration g5 rt050: median recomputed  
+PASS  calibration g5 rt050: truncation flags recomputed  0/0
+PASS  calibration g5 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0246
+PASS  calibration g5 rt050: acceptance status consistent (accepted)  None
+PASS  calibration g5 rt050: all 24 channels valid  
+PASS  calibration g6 rt025: median recomputed  
+PASS  calibration g6 rt025: truncation flags recomputed  0/0
+PASS  calibration g6 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0109
+PASS  calibration g6 rt025: acceptance status consistent (accepted)  None
+PASS  calibration g6 rt025: all 24 channels valid  
+PASS  calibration g6 rt050: median recomputed  
+PASS  calibration g6 rt050: truncation flags recomputed  0/0
+PASS  calibration g6 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0272
+PASS  calibration g6 rt050: acceptance status consistent (accepted)  None
+PASS  calibration g6 rt050: all 24 channels valid  
+PASS  calibration g7 rt025: median recomputed  
+PASS  calibration g7 rt025: truncation flags recomputed  0/0
+PASS  calibration g7 rt025: |median/target-1| <= 20% (outer acceptance limit)  -0.0113
+PASS  calibration g7 rt025: acceptance status consistent (accepted)  None
+PASS  calibration g7 rt025: all 24 channels valid  
+PASS  calibration g7 rt050: median recomputed  
+PASS  calibration g7 rt050: truncation flags recomputed  0/0
+PASS  calibration g7 rt050: |median/target-1| <= 20% (outer acceptance limit)  -0.0093
+PASS  calibration g7 rt050: acceptance status consistent (accepted)  None
+PASS  calibration g7 rt050: all 24 channels valid  
+PASS  bench cc: RTF median == median_ms / 500 ms  
+PASS  bench cc: RTF p95 == p95_ms / 500 ms  
+PASS  bench cc: n == observations x reps  1920
+PASS  bench cc: min <= median <= p95 <= max  
+PASS  bench gcc: RTF median == median_ms / 500 ms  
+PASS  bench gcc: RTF p95 == p95_ms / 500 ms  
+PASS  bench gcc: n == observations x reps  1920
+PASS  bench gcc: min <= median <= p95 <= max  
+PASS  bench srp: RTF median == median_ms / 500 ms  
+PASS  bench srp: RTF p95 == p95_ms / 500 ms  
+PASS  bench srp: n == observations x reps  1920
+PASS  bench srp: min <= median <= p95 <= max  
+PASS  bench_m2a: protocol settings (96 observations, 20 warm-up, 20 reps)  96/20/20
+PASS  bench_m2a: (method, rep, observation) combinations unique  
+PASS  bench_m2a: complete, 5760 records = 3 x 1920  
+PASS  bench_m2a: method order rotated by (rep + observation) % 3  
+PASS  bench_m2a cc: aggregates recomputed from raw per-call records  {'n': (1920, 1920), 'median_ms': (0.81705, 0.81705), 'p95_ms': (1.08648, 1.08648), 'max_ms': (7.935, 7.935), 'min_ms': (0.7398, 0.7398)}
+PASS  bench_m2a cc: RTF p95 recomputed  
+PASS  computational acceptance cc: p95 <= 25 ms  1.086 ms
+PASS  bench_m2a gcc: aggregates recomputed from raw per-call records  {'n': (1920, 1920), 'median_ms': (0.8369, 0.8369), 'p95_ms': (1.0844949999999998, 1.0844949999999998), 'max_ms': (8.1012, 8.1012), 'min_ms': (0.7671, 0.7671)}
+PASS  bench_m2a gcc: RTF p95 recomputed  
+PASS  computational acceptance gcc: p95 <= 25 ms  1.084 ms
+PASS  bench_m2a srp: aggregates recomputed from raw per-call records  {'n': (1920, 1920), 'median_ms': (1.5636, 1.5636), 'p95_ms': (1.9218099999999998, 1.9218099999999998), 'max_ms': (8.0136, 8.0136), 'min_ms': (1.4684, 1.4684)}
+PASS  bench_m2a srp: RTF p95 recomputed  
+PASS  computational acceptance srp: p95 <= 25 ms  1.922 ms
+PASS  bench_m2a resources: start >= 2 GiB, min available >= 1 GiB, peak tree RSS <= 1 GiB, no kill  {"peak_tree_rss_mib": 201.49609375, "min_available_gib": 3.6286849975585938, "policy": {"min_available_start_gib": 2.0, "ram_floor_gib": 1.0, "rss_limit_gib": 1.0, "max_order": 72}, "available_gib_sta

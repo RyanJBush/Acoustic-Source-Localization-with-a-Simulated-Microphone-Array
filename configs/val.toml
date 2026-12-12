@@ -1,0 +1,26 @@
+# Validation PROTOCOL REHEARSAL only (no tuning, no selection). Locked until a valid Freeze 1 authorization exists (ssl_doa.freeze); not generated in M2B.
+# 12 groups x 6 dirs x (3 acoustic x 4 SNR + 3 noiseless) = 1080 observations, 4320 rows. Same scenario rules as dev.
+name = "val"
+split = "val"
+root_seed = 20261210
+groups = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+n_directions = 6
+source_distance_m = [1.5, 2.5]
+acoustic = ["free", "rt025", "rt050"]
+snr_db = [20.0, 10.0, 0.0, -5.0]
+include_noiseless = true
+max_order_cap = 72      # approved policy maximum (M2A); higher needs written authorization
+band_hz = [300.0, 1400.0]
+rt60_calibration = true   # per-room absorption calibrated to measured median T30 within 5% (approved fallback)
+
+[room_order]   # lowest order passing (calibrated) in ref + 8 dev rooms; truncation check still escalates x1.25
+rt025 = 21
+rt050 = 45
+
+[room]
+length_m = [6.0, 8.0]
+width_m = [5.0, 7.0]
+height_m = [2.8, 3.4]
+array_height_m = [1.2, 1.6]
+array_wall_clearance_m = 1.0
+source_wall_clearance_m = 0.5

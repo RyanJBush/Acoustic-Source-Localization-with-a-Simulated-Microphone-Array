@@ -1,0 +1,6 @@
+NOTE: rt050 band-trend run (order 72) was refused by the policy gate at 1.76 GiB available; low-order room only.
+available at start (GiB): 1.72
+g0 rt025 src0 order 21 e=0.533 median T30 by band -> 150-300 Hz: 0.257 | 300-700 Hz: 0.229 | 700-1400 Hz: 0.267 | 1400-3000 Hz: 0.238 | 3000-6000 Hz: 0.214
+available at start (GiB): 1.71
+g0 rt025 src3 order 21 e=0.533 median T30 by band -> 150-300 Hz: 0.253 | 300-700 Hz: 0.247 | 700-1400 Hz: 0.212 | 1400-3000 Hz: 0.233 | 3000-6000 Hz: 0.209
+watchdog: {'peak_tree_rss_mib': 104.06, 'min_available_gib': 1.72}

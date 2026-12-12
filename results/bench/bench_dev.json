@@ -1,0 +1,52 @@
+{
+ "threads_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1"
+ },
+ "n_observations": 96,
+ "reps": 20,
+ "warmup_calls_per_method": 20,
+ "init_ms": 42.9645,
+ "srp_table_init_ms": 40.85389999090694,
+ "srp_table_mib": 37.11181640625,
+ "rss_before_init_mib": 131.78125,
+ "rss_after_init_mib": 171.0859375,
+ "rss_end_mib": 172.37109375,
+ "peak_wset_mib": 208.19921875,
+ "available_gib": 1.8988990783691406,
+ "methods": {
+  "cc": {
+   "n": 1920,
+   "median_ms": 0.83815,
+   "p95_ms": 1.04405,
+   "max_ms": 3.0943,
+   "min_ms": 0.7288,
+   "rtf_median": 0.0016763,
+   "rtf_p95": 0.0020881
+  },
+  "gcc": {
+   "n": 1920,
+   "median_ms": 0.87365,
+   "p95_ms": 1.0901999999999998,
+   "max_ms": 4.3382,
+   "min_ms": 0.7498,
+   "rtf_median": 0.0017473,
+   "rtf_p95": 0.0021804
+  },
+  "srp": {
+   "n": 1920,
+   "median_ms": 1.5866500000000001,
+   "p95_ms": 1.920865,
+   "max_ms": 5.4561,
+   "min_ms": 1.3856,
+   "rtf_median": 0.0031733000000000004,
+   "rtf_p95": 0.0038417300000000002
+  }
+ },
+ "config": "configs/dev.toml",
+ "groups": [
+  0,
+  1
+ ]
+}

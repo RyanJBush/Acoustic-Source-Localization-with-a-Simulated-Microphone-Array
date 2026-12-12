@@ -1,0 +1,17 @@
+group cond   nominal  broadband_T30  inband_T30  inband_DRR_dB  note
+    0 rt025  0.25     0.249              0.254       -0.09      M2A audit, source 0, order 21
+    0 rt050  0.50     0.493              0.425       -4.96      M2A audit, source 3, order 57
+    1 rt025  0.25     0.248          undefined   undefined      dev RIRs not retained; not re-simulated (M2B: no additional simulations)
+    1 rt050  0.50     0.487          undefined   undefined      dev RIRs not retained; not re-simulated (M2B: no additional simulations)
+    2 rt025  0.25     0.248              0.226       -1.13      M2A audit, source 2, order 27
+    2 rt050  0.50     0.488              0.402       -5.39      M2A audit, source 2, order 72
+    3 rt025  0.25     0.250          undefined   undefined      dev RIRs not retained; not re-simulated (M2B: no additional simulations)
+    3 rt050  0.50     0.490          undefined   undefined      dev RIRs not retained; not re-simulated (M2B: no additional simulations)
+    4 rt025  0.25     0.257          undefined   undefined      dev RIRs not retained; not re-simulated (M2B: no additional simulations)
+    4 rt050  0.50     0.494          undefined   undefined      dev RIRs not retained; not re-simulated (M2B: no additional simulations)
+    5 rt025  0.25     0.247          undefined   undefined      dev RIRs not retained; not re-simulated (M2B: no additional simulations)
+    5 rt050  0.50     0.488          undefined   undefined      dev RIRs not retained; not re-simulated (M2B: no additional simulations)
+    6 rt025  0.25     0.247          undefined   undefined      dev RIRs not retained; not re-simulated (M2B: no additional simulations)
+    6 rt050  0.50     0.486          undefined   undefined      dev RIRs not retained; not re-simulated (M2B: no additional simulations)
+    7 rt025  0.25     0.247              0.223       -3.84      M2A audit, source 2, order 27
+    7 rt050  0.50     0.495              0.387       -8.38      M2A audit, source 2, order 72

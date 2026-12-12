@@ -1,0 +1,52 @@
+{
+  "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+  "executable": "<repo>\\.venv\\Scripts\\python.exe",
+  "machine": "AMD64",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "versions": {
+    "numpy": "2.3.2",
+    "scipy": "1.16.1",
+    "matplotlib": "3.10.5",
+    "pytest": "8.4.1",
+    "psutil": "7.2.2",
+    "pyroomacoustics": "0.10.1",
+    "Cython": "3.3.2"
+  },
+  "pra_import_s": 15.355227499996545,
+  "pra_version_attr": "0.10.1",
+  "pra_constants": {
+    "c": 343.0,
+    "frac_delay_length": 81,
+    "rir_hpf_enable": true,
+    "rir_hpf_fc": 10.0
+  },
+  "smoke_rir": {
+    "room_c": 343.0,
+    "len": 736,
+    "argmax": 133,
+    "expected_direct_index_float": 133.2944606413994,
+    "compute_s": 0.0063693999836687,
+    "peak_value": 0.427528122558917,
+    "expected_peak_1_over_4pi_r": 0.039788735772973836
+  },
+  "rt60_fixture": {
+    "dims": [
+      3.0,
+      2.5,
+      2.4
+    ],
+    "rt60_target": 0.1,
+    "e_absorption": 0.7004948945602371,
+    "max_order": 19,
+    "compute_s": 0.006272099999478087,
+    "rir_len": 2741,
+    "pra_measure_rt60_T30": 0.08477138556721443,
+    "rt60_theory_sabine": 0.09999999464214293
+  },
+  "memory": {
+    "process_rss_MiB": 107.0546875,
+    "process_peak_wset_MiB": 107.17578125,
+    "system_total_GiB": 15.711071014404297,
+    "system_available_GiB": 2.0158653259277344
+  }
+}

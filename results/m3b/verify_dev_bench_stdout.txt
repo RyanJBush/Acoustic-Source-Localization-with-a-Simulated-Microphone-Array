@@ -1,0 +1,3 @@
+checks 166  pass 166  discrepancies 0
+C vs A: {'mae_baseline': 4.46151063369615, 'mae_candidate': 4.152322417664962, 'mean_diff_deg': 0.30918821603118785, 'rel_reduction': 0.06930123929236065, 'boot_ci95_diff_deg': [-0.00493565035335497, 0.6275296049228021]}
+criteria on dev (descriptive): {'rel_reduction_ge_15pct': False, 'abs_reduction_ge_1deg': False, 'ci_lower_gt_0': False, 'clean_freefield_degradation_le_1deg': True}

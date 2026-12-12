@@ -1,0 +1,17 @@
+"""Wait (max 600 s) for >= 2.3 GiB available, then launch the validation rehearsal exactly once."""
+import json, subprocess, sys, time
+import psutil
+t0 = time.time(); samples = []
+while time.time() - t0 < 600:
+    a = psutil.virtual_memory().available / 2**30; samples.append(round(a, 3))
+    if a >= 2.3:
+        break
+    time.sleep(5)
+print(json.dumps({"waited_s": round(time.time() - t0), "last_available_gib": samples[-1], "n_samples": len(samples),
+                  "min": min(samples), "max": max(samples)}), flush=True)
+cmd = [r".venv\Scripts\python.exe", "scripts/run_monitored.py", "--monitor-out", "results/val_monitor.json", "--",
+       r".venv\Scripts\python.exe", "-m", "ssl_doa", "run", "--config", "configs/val.toml", "--out", "results/val"]
+with open("results/val_run_log.txt", "w", encoding="utf-8") as f:
+    rc = subprocess.run(cmd, stdout=f, stderr=subprocess.STDOUT).returncode
+print("launch exit", rc, time.strftime("%Y-%m-%dT%H:%M:%S"))
+sys.exit(rc)

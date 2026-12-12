@@ -1,0 +1,3 @@
+checks 180  pass 180  discrepancies 0
+C vs A: {'mae_baseline': 4.298240991280102, 'mae_candidate': 3.619686693953106, 'mean_diff_deg': 0.6785542973269972, 'rel_reduction': 0.1578679042667892, 'boot_ci95_diff_deg': [0.287038010333422, 1.0470154108489544]}
+criteria on val (descriptive): {'rel_reduction_ge_15pct': True, 'abs_reduction_ge_1deg': False, 'ci_lower_gt_0': True, 'clean_freefield_degradation_le_1deg': True}

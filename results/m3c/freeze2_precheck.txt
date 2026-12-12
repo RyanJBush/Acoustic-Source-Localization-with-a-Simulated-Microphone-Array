@@ -1,0 +1,22 @@
+proposed manifest sha256 raw 569553073b5af0a117c6ff553de0b17f800f2bbae3e544227c25c0b64d62b3ba lf 569553073b5af0a117c6ff553de0b17f800f2bbae3e544227c25c0b64d62b3ba
+  matches approved 569553073b5a...: True
+freeze1 manifest sha256: 1fbadc434ba745ccde8530c8d7116e77ea36b44eaf830fad8f4991f167545cb9
+local working-tree check: 115 entries, 0 discrepancies []
+git-blob check at 273b0de: 115/115 match []
+  results/bench/bench_m3a_log.txt: manifest e3a03b067538bca5 local e3a03b067538bca5 MATCH
+  results/m3a/frozen_check_after_val.txt: manifest a4799c538b2861e7 local a4799c538b2861e7 MATCH
+  results/m3a/val_run_log_attempt2.txt: manifest a0804d5e09735da8 local a0804d5e09735da8 MATCH
+  results/m3a/verify_val_stdout.txt: manifest 5114f47d6f5696b1 local 5114f47d6f5696b1 MATCH
+  results/bench/bench_m2b_log.txt: manifest 0dea50f19ea65374 local 0dea50f19ea65374 MATCH
+  results/m2c/pytest_m2c.txt: manifest 1e60c0696e27cac1 local 1e60c0696e27cac1 MATCH
+  results/m3a/val_launcher_stdout.txt: manifest 2d406028673f4614 local 2d406028673f4614 MATCH
+  results/m3a/val_run_log.txt: manifest 0858d4fcfa02eede local 0858d4fcfa02eede MATCH
+scientific files: 51 unchanged in F2: True | all F1 entries preserved with same hashes: True
+required coverage at candidate: 51 all listed: True
+candidate full hash: 273b0de0de23d5102487a891cd0829e929bfc0a6
+1ca99fb ancestor of candidate: True | candidate ancestor of HEAD: True
+frozen-dir diff 1ca99fb..HEAD: none
+held-out results present: False | in history: False
+freeze2 files present: none
+heldout config equals Freeze 1 blob: True | split heldout groups 24 max_order_cap 72
+available RAM 4.05 GiB

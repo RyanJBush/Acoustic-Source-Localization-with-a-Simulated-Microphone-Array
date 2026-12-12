@@ -1,0 +1,23 @@
+{
+ "cmd": [
+  ".venv/Scripts/python.exe",
+  "scripts/bench.py",
+  "--config",
+  "configs/dev.toml",
+  "--reps",
+  "20",
+  "--out",
+  "results/bench/bench_m2a.json"
+ ],
+ "returncode": 0,
+ "wall_s": 13.437508600000001,
+ "available_gib_start": 3.7569198608398438,
+ "min_available_gib": 3.6145286560058594,
+ "peak_tree_rss_mib": 211.04296875,
+ "killed": null,
+ "limits": {
+  "min_start_gib": 2.0,
+  "ram_floor_gib": 1.0,
+  "rss_limit_gib": 1.0
+ }
+}

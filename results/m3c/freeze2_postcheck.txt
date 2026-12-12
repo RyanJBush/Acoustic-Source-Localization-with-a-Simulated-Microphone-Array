@@ -1,0 +1,11 @@
+HEAD 5c8c8f09f5f90be19b97056a529ce5fbb344cffe | tags ['freeze1', 'freeze2']
+freeze1 -> 1ca99fb82c10a31a85d4242e2df46219ffa1f9bc | freeze2 -> 273b0de0de23d5102487a891cd0829e929bfc0a6
+freeze2 manifest sha256 569553073b5af0a117c6ff553de0b17f800f2bbae3e544227c25c0b64d62b3ba
+verify freeze1: OK 1ca99fb
+verify freeze2: OK 273b0de | lineage freeze1 digest 1fbadc434ba7
+split val: ['freeze1']
+split heldout: ['freeze1', 'freeze2']
+configs/heldout.toml equals frozen config
+frozen-dir diff 1ca99fb..HEAD: none
+files in last commit: ['freeze/freeze2_authorization.json', 'freeze/freeze2_manifest.json', 'freeze/freeze2_manifest_build.txt']
+available RAM 4.06 GiB

@@ -1,0 +1,20 @@
+2026-12-11T19:14:47-05:00
+{"waited_s": 600, "last_available_gib": 1.828, "n_samples": 120, "min": 1.286, "max": 2.269}
+launch exit 1 2026-12-11T19:24:49
+exit 1
+2026-12-11T19:24:49-05:00
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<repo>\src\ssl_doa\__main__.py", line 3, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<repo>\src\ssl_doa\cli.py", line 71, in main
+    avail0 = enforce_start(config_max_order(cfg))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>\src\ssl_doa\resources.py", line 88, in enforce_start
+    raise ResourceGateError(f"high-order run (max order {max_order}) needs >= {min_start_gib} GiB available; "
+ssl_doa.resources.ResourceGateError: high-order run (max order 72) needs >= 2.0 GiB available; have 1.89 GiB
+MONITOR {"cmd": [".venv\\Scripts\\python.exe", "-m", "ssl_doa", "run", "--config", "configs/val.toml", "--out", "results/val"], "returncode": 1, "wall_s": 1.2278551000053994, "available_gib_start": 2.000354766845703, "min_available_gib": 1.8910598754882812, "peak_tree_rss_mib": 108.3046875, "killed": null, "limits": {"min_start_gib": 2.0, "ram_floor_gib": 1.0, "rss_limit_gib": 1.0}}
+
+[exited with code 0]

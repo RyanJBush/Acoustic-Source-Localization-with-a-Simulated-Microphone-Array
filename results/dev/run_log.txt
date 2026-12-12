@@ -1,0 +1,42 @@
+  group 0 rt025: e=0.533 order 21 iters 2 T30 median 0.249s (-0.4%) pass=True
+  group 0 rt050: e=0.340 order 57 iters 3 T30 median 0.493s (-1.5%) pass=True
+group 0 done: 360 rows, rss 155 MiB
+  group 1 rt025: e=0.555 order 21 iters 2 T30 median 0.248s (-0.8%) pass=True
+  group 1 rt050: e=0.357 order 57 iters 3 T30 median 0.487s (-2.6%) pass=True
+group 1 done: 720 rows, rss 158 MiB
+  group 2 rt025: e=0.558 order 27 iters 3 T30 median 0.248s (-0.9%) pass=True
+  group 2 rt050: e=0.356 order 72 iters 4 T30 median 0.488s (-2.4%) pass=True
+group 2 done: 1080 rows, rss 161 MiB
+  group 3 rt025: e=0.529 order 21 iters 1 T30 median 0.250s (+0.2%) pass=True
+  group 3 rt050: e=0.341 order 57 iters 3 T30 median 0.490s (-2.0%) pass=True
+group 3 done: 1440 rows, rss 162 MiB
+  group 4 rt025: e=0.515 order 21 iters 1 T30 median 0.257s (+2.6%) pass=True
+  group 4 rt050: e=0.335 order 57 iters 3 T30 median 0.494s (-1.2%) pass=True
+group 4 done: 1800 rows, rss 164 MiB
+  group 5 rt025: e=0.551 order 21 iters 2 T30 median 0.247s (-1.1%) pass=True
+  group 5 rt050: e=0.355 order 57 iters 3 T30 median 0.488s (-2.5%) pass=True
+group 5 done: 2160 rows, rss 166 MiB
+  group 6 rt025: e=0.522 order 27 iters 3 T30 median 0.247s (-1.1%) pass=True
+  group 6 rt050: e=0.333 order 72 iters 4 T30 median 0.486s (-2.7%) pass=True
+group 6 done: 2520 rows, rss 168 MiB
+  group 7 rt025: e=0.499 order 27 iters 3 T30 median 0.247s (-1.1%) pass=True
+  group 7 rt050: e=0.305 order 72 iters 4 T30 median 0.495s (-0.9%) pass=True
+group 7 done: 2880 rows, rss 159 MiB
+{
+ "n_observations": 720,
+ "run_wall_s": 28.04015499999514,
+ "peak_wset_mib": 328.0625,
+ "clean_freefield_mae": {
+  "cc": 0.011317323112686259,
+  "gcc": 0.016130248832523602,
+  "srp": 0.009392377550993203,
+  "oracle": 0.004583556947715432
+ },
+ "snr_check": {
+  "n": 576,
+  "max_abs_dev_db": 7.993605777301127e-15,
+  "fullband_minus_inband_db_mean": -5.269516318111462
+ },
+ "n_invalid_rows": 0
+}
+MONITOR {"cmd": [".venv/Scripts/python.exe", "-m", "ssl_doa", "run", "--config", "configs/dev.toml", "--out", "results/dev"], "returncode": 0, "wall_s": 29.55649800001993, "available_gib_start": 2.1324195861816406, "min_available_gib": 1.8072357177734375, "peak_tree_rss_mib": 327.15234375, "killed": null, "limits": {"ram_floor_gib": 1.0, "rss_limit_gib": 1.0}}

@@ -1,0 +1,52 @@
+{
+ "threads_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1"
+ },
+ "n_observations": 12,
+ "reps": 20,
+ "warmup_calls_per_method": 20,
+ "init_ms": 49.9596,
+ "srp_table_init_ms": 47.94869999750517,
+ "srp_table_mib": 37.11181640625,
+ "rss_before_init_mib": 106.09375,
+ "rss_after_init_mib": 145.51171875,
+ "rss_end_mib": 146.29296875,
+ "peak_wset_mib": 182.625,
+ "available_gib": 1.0989418029785156,
+ "methods": {
+  "cc": {
+   "n": 240,
+   "median_ms": 0.84135,
+   "p95_ms": 1.1355899999999999,
+   "max_ms": 2.0965,
+   "min_ms": 0.7303,
+   "rtf_median": 0.0016827,
+   "rtf_p95": 0.00227118
+  },
+  "gcc": {
+   "n": 240,
+   "median_ms": 0.85545,
+   "p95_ms": 1.2088799999999995,
+   "max_ms": 2.0928,
+   "min_ms": 0.765,
+   "rtf_median": 0.0017109,
+   "rtf_p95": 0.002417759999999999
+  },
+  "srp": {
+   "n": 240,
+   "median_ms": 1.5655999999999999,
+   "p95_ms": 2.1081749999999997,
+   "max_ms": 2.8917,
+   "min_ms": 1.4341,
+   "rtf_median": 0.0031311999999999998,
+   "rtf_p95": 0.00421635
+  }
+ },
+ "config": "configs/smoke.toml",
+ "groups": [
+  0,
+  1
+ ]
+}

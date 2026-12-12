@@ -1,0 +1,31 @@
+PASS record count 5760  [5760]
+PASS all latencies positive and finite  [min 739800 ns]
+PASS cc: 1920 records  [1920]
+PASS cc: each of 96 observations timed exactly 20 times
+PASS cc: median 0.8171 ms matches stored 0.8171
+PASS cc: p95 1.0865 ms matches stored 1.0865
+PASS cc: RTF median 0.00163, RTF p95 0.00217 match stored
+PASS cc: p95 <= 25 ms (computational acceptance)  [1.086 ms]
+PASS gcc: 1920 records  [1920]
+PASS gcc: each of 96 observations timed exactly 20 times
+PASS gcc: median 0.8369 ms matches stored 0.8369
+PASS gcc: p95 1.0845 ms matches stored 1.0845
+PASS gcc: RTF median 0.00167, RTF p95 0.00217 match stored
+PASS gcc: p95 <= 25 ms (computational acceptance)  [1.084 ms]
+PASS srp: 1920 records  [1920]
+PASS srp: each of 96 observations timed exactly 20 times
+PASS srp: median 1.5636 ms matches stored 1.5636
+PASS srp: p95 1.9218 ms matches stored 1.9218
+PASS srp: RTF median 0.00313, RTF p95 0.00384 match stored
+PASS srp: p95 <= 25 ms (computational acceptance)  [1.922 ms]
+PASS identical (rep, observation) set across methods
+PASS each (rep, observation) uses positions {0,1,2} once
+PASS each method first equally often (1920/3 = 640)  [{'cc': 640, 'gcc': 640, 'srp': 640}]
+PASS initialization measured separately  [init 46.8 ms, SRP table 37.1 MiB, RSS after init 171 MiB]
+PASS external monitor: start >= 2 GiB  [3.76 GiB]
+PASS external monitor: min available >= 1 GiB  [3.61 GiB]
+PASS external monitor: peak tree RSS <= 1024 MiB  [211 MiB]
+PASS external monitor: not killed, exit 0
+PASS in-process watchdog: peak <= 1024 MiB, min >= 1 GiB, no kill  [peak 201 MiB]
+
+checks 29  pass 29  fail 0

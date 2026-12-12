@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+# generated audio is never committed (scenarios regenerate from seeds)
+*.wav
+*.npy
+*.npz
+results/**/scratch/

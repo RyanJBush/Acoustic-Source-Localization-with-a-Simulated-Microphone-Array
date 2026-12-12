@@ -1,0 +1,50 @@
+[
+ {
+  "group": 0,
+  "condition": "rt025",
+  "available_gib_start": 2.332775115966797,
+  "min_available_gib": 2.0221786499023438,
+  "peak_tree_rss_mib": 225.4765625,
+  "wall_s": 16.56342190000578
+ },
+ {
+  "group": 0,
+  "condition": "rt050",
+  "available_gib_start": 2.2276954650878906,
+  "min_available_gib": 2.01422119140625,
+  "peak_tree_rss_mib": 251.31640625,
+  "wall_s": 2.0016097000043374
+ },
+ {
+  "group": 2,
+  "condition": "rt025",
+  "available_gib_start": 2.2290267944335938,
+  "min_available_gib": 1.9907722473144531,
+  "peak_tree_rss_mib": 228.45703125,
+  "wall_s": 2.1166565000021365
+ },
+ {
+  "group": 2,
+  "condition": "rt050",
+  "available_gib_start": 2.182270050048828,
+  "min_available_gib": 1.9709625244140625,
+  "peak_tree_rss_mib": 227.50390625,
+  "wall_s": 2.058198100014124
+ },
+ {
+  "group": 7,
+  "condition": "rt025",
+  "available_gib_start": 2.156230926513672,
+  "min_available_gib": 1.9415779113769531,
+  "peak_tree_rss_mib": 224.50390625,
+  "wall_s": 1.9853242000099272
+ },
+ {
+  "group": 7,
+  "condition": "rt050",
+  "available_gib_start": 2.1420326232910156,
+  "min_available_gib": 1.8960914611816406,
+  "peak_tree_rss_mib": 248.86328125,
+  "wall_s": 1.9668597000127193
+ }
+]

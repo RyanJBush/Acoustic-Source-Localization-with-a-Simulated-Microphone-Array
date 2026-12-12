@@ -1,0 +1,9 @@
+Freeze 2 dry run in a throw-away clone of the repository at 273b0de0de23d5102487a891cd0829e929bfc0a6
+time 2026-12-11T20:12:29-05:00
+verify_authorization(freeze2): ACCEPTED; freeze_commit 273b0de0de23d5102487a891cd0829e929bfc0a6
+require_split_authorized(heldout): ['freeze1', 'freeze2']
+configs/heldout.toml equals frozen config: yes
+NEGATIVE modified heldout config: rejected -> supplied configuration differs from the frozen configs/heldout.toml
+NEGATIVE tampered evidence: rejected -> freeze2: frozen files changed since freeze: ['modified: results/val/summary.json']
+NEGATIVE wrong Freeze 1 digest: rejected -> freeze2: record does not reference the accepted Freeze 1 manifest
+make_group was never called: no held-out scenarios generated. Clone deleted after the run.

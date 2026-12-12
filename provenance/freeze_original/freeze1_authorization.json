@@ -1,0 +1,11 @@
+{
+ "stage": "freeze1",
+ "freeze_commit": "1ca99fb82c10a31a85d4242e2df46219ffa1f9bc",
+ "manifest_path": "freeze/freeze1_manifest.json",
+ "manifest_sha256": "1fbadc434ba745ccde8530c8d7116e77ea36b44eaf830fad8f4991f167545cb9",
+ "manifest_sha256_raw": "1fbadc434ba745ccde8530c8d7116e77ea36b44eaf830fad8f4991f167545cb9",
+ "approved_by": "independent reviewer (ChatGPT), relayed by the project owner",
+ "approval_reference": "M2B review: CONDITIONAL GO; Freeze 1 authorized provided every Section 3 pre-freeze acceptance gate passes (all passed: results/m2c/prefreeze_gates.txt); validation rehearsal authorized after Freeze 1; stop before Freeze 2",
+ "approved_on": "2026-12-11",
+ "tag": "freeze1"
+}

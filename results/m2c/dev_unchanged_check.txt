@@ -1,0 +1,3 @@
+stored results/dev/summary.json vs recomputed with current code
+value differences: 0 []
+new keys only: ['/contrasts[0]/boot_n_undefined_rel_resamples', '/contrasts[0]/boot_rel_ci_note', '/contrasts[1]/boot_n_undefined_rel_resamples', '/contrasts[1]/boot_rel_ci_note', '/contrasts[2]/boot_n_undefined_rel_resamples', '/contrasts[2]/boot_rel_ci_note']

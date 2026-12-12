@@ -1,0 +1,9 @@
+Pre-freeze gates (M2C)
+split dev: permitted []
+split val: LOCKED (freeze1: no authorization record (freeze/freeze1_authorization.json))
+split heldout: LOCKED (freeze1: no authorization record (freeze/freeze1_authorization.json))
+original bench_m2b_log.txt raw sha256: ec03e724a77e72be37d15da791227fe988bcc9f31348889b4b4578c7f7bfe681 | manifest: ec03e724a77e72be37d15da791227fe988bcc9f31348889b4b4578c7f7bfe681 | match: True
+tests: 154 passed (results/m2c/pytest_m2c.txt)
+dev verification: 153 checks, 152 pass; only failure = missing raw benchmark timings (results/m2c/verify_dev)
+dev results unchanged: 0 value differences (results/m2c/dev_unchanged_check.txt); results/dev identical to a0b6361
+benchmark: refused at start, available 1.31 GiB < 2 GiB (results/bench/monitor_m2c_bench_refused.json); not retried
